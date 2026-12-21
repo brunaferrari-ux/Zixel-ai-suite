@@ -2,7 +2,7 @@
 
 Design system dos produtos web com IA da Zetti: **Vyzio, Taxz, Geniuz, Zal.ia, B.it e Zetti**. Serve para protótipos de alta fidelidade, POCs e telas internas, feitos por pessoas ou por IAs.
 
-> **Versão 0.1 · POC · ponto de partida.** O design system e a base das telas ainda podem mudar, e um produto pode ganhar identidade própria usando o design system. Toda mudança de padrão passa pelos departamentos de UX e de Produto. O Figma é a fonte da verdade.
+> **Versão 0.2 · POC · ponto de partida.** O design system e a base das telas ainda podem mudar, e um produto pode ganhar identidade própria usando o design system. Toda mudança de padrão passa pelos departamentos de UX e de Produto. O Figma é a fonte da verdade.
 
 ## Uso com inteligência artificial
 

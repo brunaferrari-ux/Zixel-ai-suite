@@ -35,7 +35,7 @@ Até 5 áreas
 │ Logo do produto    [ Top Navigation ]   Loja ▾  🎨  ☀  (MS)▾ │  barra superior
 ├────────────┬─────────────────────────────────────────────────┤
 │ Side Menu  │   Título da página               [ações]        │
-│ (opcional) │   conteúdo · até 1280 px, centralizado          │
+│ (opcional) │   conteúdo · até 1440 px, centralizado          │
 │ 300 / 46   │                                                 │
 └────────────┴─────────────────────────────────────────────────┘
 
@@ -44,7 +44,7 @@ Até 5 áreas
 │ Logo do produto                         Loja ▾  🎨  ☀  (MS)▾ │  barra superior
 ├────────────┬─────────────────────────────────────────────────┤
 │ Side Menu  │   Título da página               [ações]        │
-│ (áreas)    │   conteúdo · até 1280 px, centralizado          │
+│ (áreas)    │   conteúdo · até 1440 px, centralizado          │
 │ 300 / 46   │                                                 │
 └────────────┴─────────────────────────────────────────────────┘
 ```
@@ -56,14 +56,14 @@ Até 5 áreas
   - **Loja (Show store):** Dropdown em pílula com o ícone de loja. Só existe quando o produto trabalha por loja.
   - **Botões de tema (Show theme buttons):** estilo (paleta) e modo (sol/lua), Icon Button Secondary (Glass no Futuristic). O produto escolhe: **ou ficam na barra, ou ficam só no menu do usuário e em Configurações**. A escolha vale para todas as telas do produto.
   - **Usuário:** o User Menu (avatar), sempre o último item. É o único item obrigatório.
-- A barra tem 48 de altura e fica no topo. A largura é a mesma do corpo da página (`size-page-max`), centralizada: 1280 sem Side Menu e 1612 com Side Menu ou Chat History (300 + 32 + 1280). Assim o logo alinha com o menu. Em telas menores, fica entre as margens da página.
+- A barra tem 48 de altura e fica no topo. A largura é a mesma do corpo da página (`size-page-max`), centralizada: 1440 sem Side Menu e 1772 com Side Menu ou Chat History (300 + 32 + 1440). Assim o logo alinha com o menu. Em telas menores, fica entre as margens da página.
 
 **Configuração da página (igual em todos os produtos):**
 1. App Header no topo, com 24 de margem em cima e 48 nas laterais.
 2. 32 abaixo da barra começa o corpo.
 3. Se houver Side Menu, ele fica **sempre à esquerda**, colado à margem de 48, com 300 de largura (46 recolhido). Nunca à direita.
 4. 32 entre o Side Menu e o conteúdo.
-5. O conteúdo vai até 1280 px. O header e o corpo (menu + conteúdo) ficam juntos, centralizados na tela, com a mesma largura máxima (`size-page-max`).
+5. O conteúdo vai até 1440 px. O header e o corpo (menu + conteúdo) ficam juntos, centralizados na tela, com a mesma largura máxima (`size-page-max`).
    - **A grade cresce com a largura:** quando o conteúdo passa de 1200, as grades de cartões ganham uma coluna (nos Insights, 3 colunas de cartões + a coluna de prioridade = 4). Nos Dashboards, os KPIs já ficam 4 por linha.
 6. No topo do conteúdo: título da página à esquerda e ações à direita, na mesma linha.
 7. Painéis de apoio (Drawer, chat flutuante da Zal.ia) abrem **sempre pela direita**.
@@ -71,7 +71,7 @@ Até 5 áreas
 **Página:**
 - Margem `space-page-margin-x` (48) nas laterais e `space-page-margin-top` (24) no topo.
 - 32 entre o menu lateral e o conteúdo, e entre a barra superior e o corpo.
-- O conteúdo vai até `size-content-max` (1280 px). O header e o corpo vão até `size-page-max`: 1280 sem menu lateral, 1612 com ele, sempre centralizados.
+- O conteúdo vai até `size-content-max` (1440 px). O header e o corpo vão até `size-page-max`: 1440 sem menu lateral, 1772 com ele, sempre centralizados.
 - Título da página em `display-26-medium`. As ações da página ficam à direita do título, na mesma linha.
 - 24 entre seções e 16 entre itens de grade (`space-grid-gap`).
 - Tudo no grid de 4. Controles com 44 de altura.
@@ -99,7 +99,7 @@ Até 5 áreas
 
 **Sem menu lateral:**
 - Use quando a área tem uma tela só, em telas de foco (login, onboarding, fluxo com Stepper), em detalhes e formulários longos abertos a partir de uma lista, e em telas embutidas em outro sistema.
-- Nesses casos, o conteúdo continua com até 1280 px, centralizado na tela.
+- Nesses casos, o conteúdo continua com até 1440 px, centralizado na tela.
 
 **Sem barra superior:** login e telas de acesso. Os botões de estilo e de modo continuam no canto de cima à direita, no mesmo lugar.
 

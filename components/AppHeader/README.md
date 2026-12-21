@@ -19,7 +19,7 @@ A barra superior padrão de todos os produtos: logo à esquerda, Top Navigation 
 - **Loja:** Dropdown em pílula, 44 de altura, ícone storefront, padding 0 16
 - **Tema:** Icon Button Secondary (Glass no Futuristic), 44
 - **Usuário:** User Menu (Avatar 32 + chevron), sempre o último item
-- **Largura:** Fill até `size-page-max`, centralizado (`max-width` + `margin-inline: auto`): 1280 sem Side Menu; 1612 com Side Menu ou Chat History (300 + 32 + 1280), alinhado ao corpo da página. Em telas menores, fica entre as margens de 48 (`space-page-margin-x`); 24 no topo. Mínimo de 1160 com Top Navigation. O tema troca o valor sozinho quando a tela tem Side Menu.
+- **Largura:** Fill até `size-page-max`, centralizado (`max-width` + `margin-inline: auto`): 1440 sem Side Menu; 1772 com Side Menu ou Chat History (300 + 32 + 1440), alinhado ao corpo da página. Em telas menores, fica entre as margens de 48 (`space-page-margin-x`); 24 no topo. Mínimo de 1160 com Top Navigation. O tema troca o valor sozinho quando a tela tem Side Menu.
 
 ## Tokens
 
