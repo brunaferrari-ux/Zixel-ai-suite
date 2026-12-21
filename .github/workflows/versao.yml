@@ -5,7 +5,7 @@ name: Versões
 on:
   push:
     branches: [main]
-    paths: [CHANGELOG.md]
+    paths: [CHANGELOG.md, .github/workflows/versao.yml]
   workflow_dispatch:
 
 permissions:

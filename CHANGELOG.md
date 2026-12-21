@@ -8,6 +8,9 @@ Como as versões são numeradas: ver [GOVERNANCA.md](GOVERNANCA.md#5-versões). 
 - Largura máxima do conteúdo (`size-content-max`) de 1280 para **1440**. Com Side Menu ou Chat History, o header e o corpo vão até 1772 (300 + 32 + 1440). Pensado para os monitores de 1920 que a equipe e os clientes usam: a tela fica praticamente cheia, só com as margens.
 - Fontes geradas a partir dos arquivos originais da Neue Montreal e da Recital (enviados pelo marketing). Mesmas medidas; nada muda de lugar.
 
+**Entrou**
+- Tags e releases automáticas: cada versão registrada aqui ganha a sua tag (`vX.Y`) e a sua release no GitHub.
+
 ## 0.1 · POC (dezembro de 2026)
 
 Primeira versão do repositório. **É um ponto de partida:** o design system e a base das telas ainda podem mudar.
