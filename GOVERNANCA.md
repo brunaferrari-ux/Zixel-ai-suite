@@ -81,4 +81,4 @@ Sai quando UX e Produto aprovarem o design system e a base das telas. A partir d
 
 ## 6. Antes de abrir o repositório
 
-- **Licença das fontes:** a Neue Montreal é uma fonte comercial. Até a licença web ser confirmada, o repositório fica **privado**.
+- **Licença das fontes:** a Neue Montreal (Pangram Pangram) e a Recital (Optimo) são fontes comerciais. Os arquivos de `fonts/` foram gerados a partir dos arquivos originais enviados pelo marketing, mas os arquivos não dizem qual licença foi comprada. Falta o comprovante de compra, com o tipo de licença (Desktop, Web ou App). Até isso ser confirmado, o repositório fica **privado**.

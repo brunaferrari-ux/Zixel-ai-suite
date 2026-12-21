@@ -22,4 +22,4 @@ Primeira versão do repositório. **É um ponto de partida:** o design system e 
 - Group Tabs: avaliar uma variante com o nome sempre visível.
 - Item de segundo nível do Side Menu, para produtos com 6 áreas ou mais.
 - Estilos de texto como tokens de código (hoje os tamanhos de texto do layout ainda são escritos em px).
-- Licença web da Neue Montreal: até ser confirmada, o repositório fica privado.
+- Licença das fontes: os arquivos já são os originais (marketing), mas falta o comprovante com o tipo de licença (Desktop, Web ou App). Até lá, o repositório fica privado.
