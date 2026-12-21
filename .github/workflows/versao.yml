@@ -1,0 +1,47 @@
+# Cria a tag e a release de cada versão registrada no CHANGELOG.md.
+# Regra: a versão "## X.Y · Fase (mês)" ganha a tag vX.Y no commit que adicionou essa linha ao CHANGELOG.
+name: Versões
+
+on:
+  push:
+    branches: [main]
+    paths: [CHANGELOG.md]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  tag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Criar tags e releases que faltam
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git fetch --tags --force
+          grep -E '^## [0-9]+\.[0-9]+ ·' CHANGELOG.md | while read -r line; do
+            ver=$(echo "$line" | sed -E 's/^## ([0-9]+\.[0-9]+) ·.*/\1/')
+            title=$(echo "$line" | sed -E 's/^## //; s/ \(.*\)$//')
+            tag="v$ver"
+            if git rev-parse -q --verify "refs/tags/$tag" >/dev/null; then
+              echo "$tag já existe"; continue
+            fi
+            # primeiro commit em que a linha da versão aparece no CHANGELOG
+            sha=$(git log --reverse --format=%H -S "## $ver ·" -- CHANGELOG.md | head -n1)
+            [ -z "$sha" ] && sha=$(git rev-parse HEAD)
+            # notas: o trecho da versão no CHANGELOG
+            awk -v v="## $ver ·" 'index($0,v)==1{f=1;next} /^## /{if(f)exit} f' CHANGELOG.md > notas.md
+            echo "Criando $tag em $sha"
+            git tag "$tag" "$sha"
+            git push origin "refs/tags/$tag"
+            gh release create "$tag" --title "$title" --notes-file notas.md --verify-tag
+          done
+          # a release mais nova fica marcada como a última
+          last=$(grep -E '^## [0-9]+\.[0-9]+ ·' CHANGELOG.md | head -n1 | sed -E 's/^## ([0-9]+\.[0-9]+) ·.*/v\1/')
+          gh release edit "$last" --latest || true

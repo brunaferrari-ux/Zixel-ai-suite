@@ -77,7 +77,7 @@ Sai quando UX e Produto aprovarem o design system e a base das telas. A partir d
 ### Registro
 
 - **CHANGELOG:** cada versão com número, fase e mês: "0.1 · POC (dezembro de 2026)".
-- **GitHub:** cada versão ganha uma tag com o número (`v0.1`, `v0.2`, `v1.0`).
+- **GitHub:** cada versão ganha uma tag e uma release com o número (`v0.1`, `v0.2`, `v1.0`). Isso é **automático**: basta registrar a versão no CHANGELOG, numa linha `## X.Y · Fase (mês)`, e enviar para a `main`. A automação (`.github/workflows/versao.yml`) cria a tag no commit que adicionou essa linha e a release com as notas da versão.
 
 ## 6. Antes de abrir o repositório
 
