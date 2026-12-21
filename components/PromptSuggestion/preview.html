@@ -1,0 +1,30 @@
+<!-- @dsCard group="Zal.ia" height=220 subtitle="Prompt Suggestion" -->
+<link rel="stylesheet" href="../../dist/zixel-ai.css">
+<style>
+body{margin:0}
+.pv{position:relative;isolation:isolate;padding:24px;min-height:100%;box-sizing:border-box;font-family:"Neue Montreal",ui-sans-serif,system-ui,sans-serif}
+.pv-grid{display:flex;flex-wrap:wrap;gap:24px 28px;align-items:flex-start;position:relative;z-index:1}
+.pv-cell{margin:0;display:flex;flex-direction:column;gap:10px;align-items:flex-start;min-width:0}
+.pv-cell figcaption{order:-1;font-size:12px;line-height:14px;color:var(--content-secondary)}
+.pv[hidden]{display:none!important}
+</style>
+<div id="root">
+<div class="pv theme background plain-bg" data-style="clean" data-mode="light" data-product="vyzio" data-block="std"><div class="pv-grid"><figure class="pv-cell" style=""><button type="button" class="prompt-suggestion"><span class="prompt-suggestion__label">Quais lojas ficaram abaixo da meta?</span></button><figcaption>Inline · Default</figcaption></figure><figure class="pv-cell" style=""><button type="button" class="prompt-suggestion is-hover"><span class="prompt-suggestion__label">Quais lojas ficaram abaixo da meta?</span></button><figcaption>Inline · Hover</figcaption></figure><figure class="pv-cell" style=""><button type="button" class="prompt-suggestion is-focus"><span class="prompt-suggestion__label">Quais lojas ficaram abaixo da meta?</span></button><figcaption>Inline · Focus</figcaption></figure><figure class="pv-cell" style=""><button type="button" class="prompt-suggestion prompt-suggestion--card"><span class="icon " aria-hidden="true"><svg viewBox="-24 -984 960 960"><path d="M640-160V-440H800V-160ZM400-160V-800H560V-160ZM160-160V-600H320V-160Z"/></svg></span><span class="prompt-suggestion__label">Resumo das vendas de ontem</span></button><figcaption>Card · Default</figcaption></figure><figure class="pv-cell" style=""><button type="button" class="prompt-suggestion prompt-suggestion--card is-hover"><span class="icon " aria-hidden="true"><svg viewBox="-24 -984 960 960"><path d="M640-160V-440H800V-160ZM400-160V-800H560V-160ZM160-160V-600H320V-160Z"/></svg></span><span class="prompt-suggestion__label">Resumo das vendas de ontem</span></button><figcaption>Card · Hover</figcaption></figure><figure class="pv-cell" style=""><button type="button" class="prompt-suggestion prompt-suggestion--card is-focus"><span class="icon " aria-hidden="true"><svg viewBox="-24 -984 960 960"><path d="M640-160V-440H800V-160ZM400-160V-800H560V-160ZM160-160V-600H320V-160Z"/></svg></span><span class="prompt-suggestion__label">Resumo das vendas de ontem</span></button><figcaption>Card · Focus</figcaption></figure></div></div>
+<div class="pv theme background glass-bg" data-style="futuristic" data-mode="light" data-product="vyzio" data-block="glass" hidden><div class="background__wave"></div><div class="pv-grid"><figure class="pv-cell" style=""><button type="button" class="prompt-suggestion"><span class="prompt-suggestion__label">Quais lojas ficaram abaixo da meta?</span></button><figcaption>Inline · Default</figcaption></figure><figure class="pv-cell" style=""><button type="button" class="prompt-suggestion is-hover"><span class="prompt-suggestion__label">Quais lojas ficaram abaixo da meta?</span></button><figcaption>Inline · Hover</figcaption></figure><figure class="pv-cell" style=""><button type="button" class="prompt-suggestion is-focus"><span class="prompt-suggestion__label">Quais lojas ficaram abaixo da meta?</span></button><figcaption>Inline · Focus</figcaption></figure><figure class="pv-cell" style=""><button type="button" class="prompt-suggestion prompt-suggestion--card"><span class="icon " aria-hidden="true"><svg viewBox="-24 -984 960 960"><path d="M640-160V-440H800V-160ZM400-160V-800H560V-160ZM160-160V-600H320V-160Z"/></svg></span><span class="prompt-suggestion__label">Resumo das vendas de ontem</span></button><figcaption>Card · Default</figcaption></figure><figure class="pv-cell" style=""><button type="button" class="prompt-suggestion prompt-suggestion--card is-hover"><span class="icon " aria-hidden="true"><svg viewBox="-24 -984 960 960"><path d="M640-160V-440H800V-160ZM400-160V-800H560V-160ZM160-160V-600H320V-160Z"/></svg></span><span class="prompt-suggestion__label">Resumo das vendas de ontem</span></button><figcaption>Card · Hover</figcaption></figure><figure class="pv-cell" style=""><button type="button" class="prompt-suggestion prompt-suggestion--card is-focus"><span class="icon " aria-hidden="true"><svg viewBox="-24 -984 960 960"><path d="M640-160V-440H800V-160ZM400-160V-800H560V-160ZM160-160V-600H320V-160Z"/></svg></span><span class="prompt-suggestion__label">Resumo das vendas de ontem</span></button><figcaption>Card · Focus</figcaption></figure></div></div>
+</div>
+<script>
+(function(){
+  var root=document.getElementById('root');
+  function apply(){
+    var t=(document.documentElement.getAttribute('data-theme')||'futuristic-light').split('-');
+    var style=t[0]||'futuristic',mode=(t[1]==='dark')?'dark':'light';
+    var std=root.querySelector('[data-block="std"]'),gl=root.querySelector('[data-block="glass"]');
+    var useGlass=style==='futuristic'&&!!gl;
+    std.hidden=useGlass; if(gl)gl.hidden=!useGlass;
+    std.setAttribute('data-style',style==='futuristic'?'clean':style);std.setAttribute('data-mode',mode);
+    if(gl){gl.setAttribute('data-style','futuristic');gl.setAttribute('data-mode',mode);}
+  }
+  apply();
+  new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>

@@ -1,0 +1,30 @@
+<!-- @dsCard group="Navegação" height=620 subtitle="Side Menu" -->
+<link rel="stylesheet" href="../../dist/zixel-ai.css">
+<style>
+body{margin:0}
+.pv{position:relative;isolation:isolate;padding:24px;min-height:100%;box-sizing:border-box;font-family:"Neue Montreal",ui-sans-serif,system-ui,sans-serif}
+.pv-grid{display:flex;flex-wrap:wrap;gap:24px 28px;align-items:flex-start;position:relative;z-index:1}
+.pv-cell{margin:0;display:flex;flex-direction:column;gap:10px;align-items:flex-start;min-width:0}
+.pv-cell figcaption{order:-1;font-size:12px;line-height:14px;color:var(--content-secondary)}
+.pv[hidden]{display:none!important}
+</style>
+<div id="root">
+<div class="pv theme background plain-bg" data-style="clean" data-mode="light" data-product="vyzio" data-block="std"><div class="pv-grid"><figure class="pv-cell" style="flex:1 1 100%;"><div class="side-menu surface"><button type="button" class="button button--primary" style="width:100%"><span class="icon " aria-hidden="true"><svg viewBox="-24 -984 960 960"><path d="M440-440H200V-520H440V-760H520V-520H760V-440H520V-200H440Z"/></svg></span>Novo dashboard</button><div class="side-menu__group"><span class="side-menu__group-title">Da rede</span><button type="button" class="menu-item is-active">Visão geral</button><button type="button" class="menu-item">Vendas por loja</button><button type="button" class="menu-item">Estoque e ruptura</button></div><div class="side-menu__group"><span class="side-menu__group-title">Meus dashboards</span><button type="button" class="menu-item">Campanha de novembro</button></div><hr class="side-menu__divider"><button type="button" class="menu-item side-menu__collapse" data-act="side-close"><span class="icon " aria-hidden="true"><svg viewBox="0 -984 960 960"><path d="M560-240 320-480 560-720 616-664 432-480 616-296Z"/></svg></span>Recolher menu</button></div><figcaption>Expanded</figcaption></figure></div></div>
+<div class="pv theme background glass-bg" data-style="futuristic" data-mode="light" data-product="vyzio" data-block="glass" hidden><div class="background__wave"></div><div class="pv-grid"><figure class="pv-cell" style="flex:1 1 100%;"><div class="side-menu surface"><button type="button" class="button button--primary" style="width:100%"><span class="icon " aria-hidden="true"><svg viewBox="-24 -984 960 960"><path d="M440-440H200V-520H440V-760H520V-520H760V-440H520V-200H440Z"/></svg></span>Novo dashboard</button><div class="side-menu__group"><span class="side-menu__group-title">Da rede</span><button type="button" class="menu-item is-active">Visão geral</button><button type="button" class="menu-item">Vendas por loja</button><button type="button" class="menu-item">Estoque e ruptura</button></div><div class="side-menu__group"><span class="side-menu__group-title">Meus dashboards</span><button type="button" class="menu-item">Campanha de novembro</button></div><hr class="side-menu__divider"><button type="button" class="menu-item side-menu__collapse" data-act="side-close"><span class="icon " aria-hidden="true"><svg viewBox="0 -984 960 960"><path d="M560-240 320-480 560-720 616-664 432-480 616-296Z"/></svg></span>Recolher menu</button></div><figcaption>Expanded</figcaption></figure></div></div>
+</div>
+<script>
+(function(){
+  var root=document.getElementById('root');
+  function apply(){
+    var t=(document.documentElement.getAttribute('data-theme')||'futuristic-light').split('-');
+    var style=t[0]||'futuristic',mode=(t[1]==='dark')?'dark':'light';
+    var std=root.querySelector('[data-block="std"]'),gl=root.querySelector('[data-block="glass"]');
+    var useGlass=style==='futuristic'&&!!gl;
+    std.hidden=useGlass; if(gl)gl.hidden=!useGlass;
+    std.setAttribute('data-style',style==='futuristic'?'clean':style);std.setAttribute('data-mode',mode);
+    if(gl){gl.setAttribute('data-style','futuristic');gl.setAttribute('data-mode',mode);}
+  }
+  apply();
+  new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>

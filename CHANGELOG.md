@@ -1,0 +1,25 @@
+# Histórico de versões
+
+Como as versões são numeradas: ver [GOVERNANCA.md](GOVERNANCA.md#5-versões). Enquanto o número começar com 0, tudo pode mudar.
+
+## 0.1 · POC (dezembro de 2026)
+
+Primeira versão do repositório. **É um ponto de partida:** o design system e a base das telas ainda podem mudar.
+
+**Entrou**
+- 52 componentes com README e prévia, com os mesmos nomes do Figma (`mWiqSk8khbPyKR6otuVjKf`).
+- Tokens de cor, tipografia, espaço e raio em três camadas: primitivos, layout e componente (`tokens/tokens.json`).
+- Três estilos (Futuristic, Modern e Clean), claro e escuro, para Vyzio, Taxz, Geniuz, Zal.ia, B.it e Zetti.
+- Ícones Material Symbols Sharp (FILL 1, peso 400, tamanho óptico 24) e o símbolo da Zal.ia.
+- Projeto inicial (`exemplos/projeto-inicial/`) com a casca comum e três modelos de página.
+- App Header e corpo da página com a mesma largura máxima (`size-page-max`): 1280 sem Side Menu, 1612 com Side Menu ou Chat History, centralizados.
+- Vyzio como referência (`exemplos/vyzio/`).
+- Verificador de tokens (`scripts/verificar.py`).
+- Governança e regras de uso com IA.
+
+**Em aberto**
+- KPI Card: o texto "vs. período anterior" tem 10 px, abaixo do mínimo de 12 sobre vidro.
+- Group Tabs: avaliar uma variante com o nome sempre visível.
+- Item de segundo nível do Side Menu, para produtos com 6 áreas ou mais.
+- Estilos de texto como tokens de código (hoje os tamanhos de texto do layout ainda são escritos em px).
+- Licença web da Neue Montreal: até ser confirmada, o repositório fica privado.

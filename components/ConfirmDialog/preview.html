@@ -1,0 +1,30 @@
+<!-- @dsCard group="Modais" height=340 subtitle="Confirm Dialog" -->
+<link rel="stylesheet" href="../../dist/zixel-ai.css">
+<style>
+body{margin:0}
+.pv{position:relative;isolation:isolate;padding:24px;min-height:100%;box-sizing:border-box;font-family:"Neue Montreal",ui-sans-serif,system-ui,sans-serif}
+.pv-grid{display:flex;flex-wrap:wrap;gap:24px 28px;align-items:flex-start;position:relative;z-index:1}
+.pv-cell{margin:0;display:flex;flex-direction:column;gap:10px;align-items:flex-start;min-width:0}
+.pv-cell figcaption{order:-1;font-size:12px;line-height:14px;color:var(--content-secondary)}
+.pv[hidden]{display:none!important}
+</style>
+<div id="root">
+<div class="pv theme background plain-bg" data-style="clean" data-mode="light" data-product="vyzio" data-block="std"><div class="pv-grid"><figure class="pv-cell" style="flex:1 1 100%;"><div class="confirm-dialog overlay"><div class="dialog" role="dialog" aria-modal="true"><div class="dialog__header"><h4 class="dialog__title">Excluir o dashboard?</h4><button type="button" class="button button--tertiary icon-button" aria-label="Fechar" title="Fechar"><span class="icon " aria-hidden="true"><svg viewBox="-24 -960 960 960"><path d="M256-200 200-256 424-480 200-704 256-760 480-536 704-760 760-704 536-480 760-256 704-200 480-424Z"/></svg></span></button></div><div class="dialog__body">“Campanha de novembro” e os módulos dele serão apagados. Essa ação não pode ser desfeita.</div><div class="dialog__footer"><button type="button" class="button button--secondary">Cancelar</button><button type="button" class="button button--primary">Excluir dashboard</button></div></div></div><figcaption>Destructive</figcaption></figure><figure class="pv-cell" style="flex:1 1 100%;"><div class="confirm-dialog overlay"><div class="dialog" role="dialog" aria-modal="true"><div class="dialog__header"><h4 class="dialog__title">Sair sem salvar?</h4><button type="button" class="button button--tertiary icon-button" aria-label="Fechar" title="Fechar"><span class="icon " aria-hidden="true"><svg viewBox="-24 -960 960 960"><path d="M256-200 200-256 424-480 200-704 256-760 480-536 704-760 760-704 536-480 760-256 704-200 480-424Z"/></svg></span></button></div><div class="dialog__body">As mudanças deste dashboard serão perdidas.</div><div class="dialog__footer"><button type="button" class="button button--secondary">Cancelar</button><button type="button" class="button button--primary">Sair sem salvar</button></div></div></div><figcaption>Neutral</figcaption></figure></div></div>
+<div class="pv theme background glass-bg" data-style="futuristic" data-mode="light" data-product="vyzio" data-block="glass" hidden><div class="background__wave"></div><div class="pv-grid"><figure class="pv-cell" style="flex:1 1 100%;"><div class="confirm-dialog overlay"><div class="dialog" role="dialog" aria-modal="true"><div class="dialog__header"><h4 class="dialog__title">Excluir o dashboard?</h4><button type="button" class="button button--tertiary icon-button" aria-label="Fechar" title="Fechar"><span class="icon " aria-hidden="true"><svg viewBox="-24 -960 960 960"><path d="M256-200 200-256 424-480 200-704 256-760 480-536 704-760 760-704 536-480 760-256 704-200 480-424Z"/></svg></span></button></div><div class="dialog__body">“Campanha de novembro” e os módulos dele serão apagados. Essa ação não pode ser desfeita.</div><div class="dialog__footer"><button type="button" class="button button--secondary">Cancelar</button><button type="button" class="button button--primary">Excluir dashboard</button></div></div></div><figcaption>Destructive</figcaption></figure><figure class="pv-cell" style="flex:1 1 100%;"><div class="confirm-dialog overlay"><div class="dialog" role="dialog" aria-modal="true"><div class="dialog__header"><h4 class="dialog__title">Sair sem salvar?</h4><button type="button" class="button button--tertiary icon-button" aria-label="Fechar" title="Fechar"><span class="icon " aria-hidden="true"><svg viewBox="-24 -960 960 960"><path d="M256-200 200-256 424-480 200-704 256-760 480-536 704-760 760-704 536-480 760-256 704-200 480-424Z"/></svg></span></button></div><div class="dialog__body">As mudanças deste dashboard serão perdidas.</div><div class="dialog__footer"><button type="button" class="button button--secondary">Cancelar</button><button type="button" class="button button--primary">Sair sem salvar</button></div></div></div><figcaption>Neutral</figcaption></figure></div></div>
+</div>
+<script>
+(function(){
+  var root=document.getElementById('root');
+  function apply(){
+    var t=(document.documentElement.getAttribute('data-theme')||'futuristic-light').split('-');
+    var style=t[0]||'futuristic',mode=(t[1]==='dark')?'dark':'light';
+    var std=root.querySelector('[data-block="std"]'),gl=root.querySelector('[data-block="glass"]');
+    var useGlass=style==='futuristic'&&!!gl;
+    std.hidden=useGlass; if(gl)gl.hidden=!useGlass;
+    std.setAttribute('data-style',style==='futuristic'?'clean':style);std.setAttribute('data-mode',mode);
+    if(gl){gl.setAttribute('data-style','futuristic');gl.setAttribute('data-mode',mode);}
+  }
+  apply();
+  new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>

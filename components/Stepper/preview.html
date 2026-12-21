@@ -1,0 +1,30 @@
+<!-- @dsCard group="Navegação" height=360 subtitle="Stepper" -->
+<link rel="stylesheet" href="../../dist/zixel-ai.css">
+<style>
+body{margin:0}
+.pv{position:relative;isolation:isolate;padding:24px;min-height:100%;box-sizing:border-box;font-family:"Neue Montreal",ui-sans-serif,system-ui,sans-serif}
+.pv-grid{display:flex;flex-wrap:wrap;gap:24px 28px;align-items:flex-start;position:relative;z-index:1}
+.pv-cell{margin:0;display:flex;flex-direction:column;gap:10px;align-items:flex-start;min-width:0}
+.pv-cell figcaption{order:-1;font-size:12px;line-height:14px;color:var(--content-secondary)}
+.pv[hidden]{display:none!important}
+</style>
+<div id="root">
+<div class="pv theme background plain-bg" data-style="clean" data-mode="light" data-product="vyzio" data-block="std"><div class="pv-grid"><figure class="pv-cell" style="flex:1 1 100%;"><div class="stepper"><span class="stepper__counter">Etapa 1 de 3</span><ol class="stepper__steps"><li class="stepper__step stepper__step--current"><span class="stepper__track"></span><span class="stepper__heading"><span class="stepper__number">1</span><span class="stepper__title">Dados</span></span><span class="stepper__description">Nome e período</span></li><li class="stepper__step "><span class="stepper__track"></span><span class="stepper__heading"><span class="stepper__number">2</span><span class="stepper__title">Lojas</span></span></li><li class="stepper__step "><span class="stepper__track"></span><span class="stepper__heading"><span class="stepper__number">3</span><span class="stepper__title">Revisão</span></span></li></ol></div><figcaption>Step 1</figcaption></figure><figure class="pv-cell" style="flex:1 1 100%;"><div class="stepper"><span class="stepper__counter">Etapa 2 de 3</span><ol class="stepper__steps"><li class="stepper__step stepper__step--completed"><span class="stepper__track"></span><span class="stepper__heading"><span class="stepper__number"><span class="icon " aria-hidden="true"><svg viewBox="-24 -984 960 960"><path d="M382-240 154-468 211-525 382-354 749-721 806-664Z"/></svg></span></span><span class="stepper__title">Dados</span></span></li><li class="stepper__step stepper__step--current"><span class="stepper__track"></span><span class="stepper__heading"><span class="stepper__number">2</span><span class="stepper__title">Lojas</span></span><span class="stepper__description">Quais lojas entram</span></li><li class="stepper__step "><span class="stepper__track"></span><span class="stepper__heading"><span class="stepper__number">3</span><span class="stepper__title">Revisão</span></span></li></ol></div><figcaption>Step 2</figcaption></figure><figure class="pv-cell" style="flex:1 1 100%;"><div class="stepper"><span class="stepper__counter">Etapa 3 de 3</span><ol class="stepper__steps"><li class="stepper__step stepper__step--completed"><span class="stepper__track"></span><span class="stepper__heading"><span class="stepper__number"><span class="icon " aria-hidden="true"><svg viewBox="-24 -984 960 960"><path d="M382-240 154-468 211-525 382-354 749-721 806-664Z"/></svg></span></span><span class="stepper__title">Dados</span></span></li><li class="stepper__step stepper__step--completed"><span class="stepper__track"></span><span class="stepper__heading"><span class="stepper__number"><span class="icon " aria-hidden="true"><svg viewBox="-24 -984 960 960"><path d="M382-240 154-468 211-525 382-354 749-721 806-664Z"/></svg></span></span><span class="stepper__title">Lojas</span></span></li><li class="stepper__step stepper__step--current"><span class="stepper__track"></span><span class="stepper__heading"><span class="stepper__number">3</span><span class="stepper__title">Revisão</span></span><span class="stepper__description">Confira e salve</span></li></ol></div><figcaption>Step 3</figcaption></figure><figure class="pv-cell" style="flex:1 1 100%;"><div class="stepper"><span class="stepper__counter">Concluído</span><ol class="stepper__steps"><li class="stepper__step stepper__step--completed"><span class="stepper__track"></span><span class="stepper__heading"><span class="stepper__number"><span class="icon " aria-hidden="true"><svg viewBox="-24 -984 960 960"><path d="M382-240 154-468 211-525 382-354 749-721 806-664Z"/></svg></span></span><span class="stepper__title">Dados</span></span></li><li class="stepper__step stepper__step--completed"><span class="stepper__track"></span><span class="stepper__heading"><span class="stepper__number"><span class="icon " aria-hidden="true"><svg viewBox="-24 -984 960 960"><path d="M382-240 154-468 211-525 382-354 749-721 806-664Z"/></svg></span></span><span class="stepper__title">Lojas</span></span></li><li class="stepper__step stepper__step--completed"><span class="stepper__track"></span><span class="stepper__heading"><span class="stepper__number"><span class="icon " aria-hidden="true"><svg viewBox="-24 -984 960 960"><path d="M382-240 154-468 211-525 382-354 749-721 806-664Z"/></svg></span></span><span class="stepper__title">Revisão</span></span></li></ol></div><figcaption>Completed</figcaption></figure></div></div>
+
+</div>
+<script>
+(function(){
+  var root=document.getElementById('root');
+  function apply(){
+    var t=(document.documentElement.getAttribute('data-theme')||'futuristic-light').split('-');
+    var style=t[0]||'futuristic',mode=(t[1]==='dark')?'dark':'light';
+    var std=root.querySelector('[data-block="std"]'),gl=root.querySelector('[data-block="glass"]');
+    var useGlass=style==='futuristic'&&!!gl;
+    std.hidden=useGlass; if(gl)gl.hidden=!useGlass;
+    std.setAttribute('data-style',style==='futuristic'?'clean':style);std.setAttribute('data-mode',mode);
+    if(gl){gl.setAttribute('data-style','futuristic');gl.setAttribute('data-mode',mode);}
+  }
+  apply();
+  new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>

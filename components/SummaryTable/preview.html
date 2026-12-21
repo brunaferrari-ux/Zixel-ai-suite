@@ -1,0 +1,30 @@
+<!-- @dsCard group="Zal.ia" height=300 subtitle="Summary Table" -->
+<link rel="stylesheet" href="../../dist/zixel-ai.css">
+<style>
+body{margin:0}
+.pv{position:relative;isolation:isolate;padding:24px;min-height:100%;box-sizing:border-box;font-family:"Neue Montreal",ui-sans-serif,system-ui,sans-serif}
+.pv-grid{display:flex;flex-wrap:wrap;gap:24px 28px;align-items:flex-start;position:relative;z-index:1}
+.pv-cell{margin:0;display:flex;flex-direction:column;gap:10px;align-items:flex-start;min-width:0}
+.pv-cell figcaption{order:-1;font-size:12px;line-height:14px;color:var(--content-secondary)}
+.pv[hidden]{display:none!important}
+</style>
+<div id="root">
+<div class="pv theme background plain-bg" data-style="clean" data-mode="light" data-product="vyzio" data-block="std"><div class="pv-grid"><figure class="pv-cell" style="flex:1 1 100%;"><div class="summary-table surface"><div class="summary-table__header"><b class="summary-table__title">Lojas abaixo da meta · outubro</b><span class="summary-table__subtitle" style="color:var(--content-secondary);font-size:12px">2 de 12 lojas</span></div><div class="summary-table__row"><span class="summary-table__label">Loja Lago Azul</span><span class="summary-table__label">R$ 263.500</span><span class="summary-table__label" style="color:var(--content-feedback-error)">−R$ 16.500</span><span class="status-tag status-tag--error">94%</span></div><div class="summary-table__row"><span class="summary-table__label">Loja Vila Nova</span><span class="summary-table__label">R$ 298.140</span><span class="summary-table__label" style="color:var(--content-feedback-error)">−R$ 1.860</span><span class="status-tag status-tag--error">99%</span></div></div><figcaption>Tela cheia</figcaption></figure></div></div>
+<div class="pv theme background glass-bg" data-style="futuristic" data-mode="light" data-product="vyzio" data-block="glass" hidden><div class="background__wave"></div><div class="pv-grid"><figure class="pv-cell" style="flex:1 1 100%;"><div class="summary-table surface"><div class="summary-table__header"><b class="summary-table__title">Lojas abaixo da meta · outubro</b><span class="summary-table__subtitle" style="color:var(--content-secondary);font-size:12px">2 de 12 lojas</span></div><div class="summary-table__row"><span class="summary-table__label">Loja Lago Azul</span><span class="summary-table__label">R$ 263.500</span><span class="summary-table__label" style="color:var(--content-feedback-error)">−R$ 16.500</span><span class="status-tag status-tag--error">94%</span></div><div class="summary-table__row"><span class="summary-table__label">Loja Vila Nova</span><span class="summary-table__label">R$ 298.140</span><span class="summary-table__label" style="color:var(--content-feedback-error)">−R$ 1.860</span><span class="status-tag status-tag--error">99%</span></div></div><figcaption>Tela cheia</figcaption></figure></div></div>
+</div>
+<script>
+(function(){
+  var root=document.getElementById('root');
+  function apply(){
+    var t=(document.documentElement.getAttribute('data-theme')||'futuristic-light').split('-');
+    var style=t[0]||'futuristic',mode=(t[1]==='dark')?'dark':'light';
+    var std=root.querySelector('[data-block="std"]'),gl=root.querySelector('[data-block="glass"]');
+    var useGlass=style==='futuristic'&&!!gl;
+    std.hidden=useGlass; if(gl)gl.hidden=!useGlass;
+    std.setAttribute('data-style',style==='futuristic'?'clean':style);std.setAttribute('data-mode',mode);
+    if(gl){gl.setAttribute('data-style','futuristic');gl.setAttribute('data-mode',mode);}
+  }
+  apply();
+  new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>

@@ -1,0 +1,30 @@
+<!-- @dsCard group="Dados" height=240 subtitle="Metric Block" -->
+<link rel="stylesheet" href="../../dist/zixel-ai.css">
+<style>
+body{margin:0}
+.pv{position:relative;isolation:isolate;padding:24px;min-height:100%;box-sizing:border-box;font-family:"Neue Montreal",ui-sans-serif,system-ui,sans-serif}
+.pv-grid{display:flex;flex-wrap:wrap;gap:24px 28px;align-items:flex-start;position:relative;z-index:1}
+.pv-cell{margin:0;display:flex;flex-direction:column;gap:10px;align-items:flex-start;min-width:0}
+.pv-cell figcaption{order:-1;font-size:12px;line-height:14px;color:var(--content-secondary)}
+.pv[hidden]{display:none!important}
+</style>
+<div id="root">
+<div class="pv theme background plain-bg" data-style="clean" data-mode="light" data-product="vyzio" data-block="std"><div class="pv-grid"><figure class="pv-cell" style=""><div class="metric-block"><svg class="metric-block__trend" viewBox="0 0 316 28" preserveAspectRatio="none"><polyline points="0,24 40,20 80,22 120,14 160,16 200,9 240,11 280,5 316,2" fill="none" stroke="var(--chart-highlight)" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg><div class="metric-block__value-row"><b class="metric-block__value">412,38</b><span class="metric-block__unit">mil reais</span><i class="metric-block__divider"></i><span class="metric-block__goal">meta 380 mil</span></div></div><figcaption>Value</figcaption></figure><figure class="pv-cell" style=""><div class="metric-block"><div class="metric-block__value-row"><b class="metric-block__value">3</b><span class="metric-block__unit">unidades</span><i class="metric-block__divider"></i><span class="metric-block__goal">mín. 24</span></div><span class="metric-block__progress-bar"><i class="metric-block__fill" style="width:12%"></i></span></div><figcaption>Stock</figcaption></figure><figure class="pv-cell" style=""><div class="metric-block"><div class="metric-block__value-row"><b class="metric-block__value">1</b><span class="metric-block__unit">dia</span><i class="metric-block__divider"></i><span class="metric-block__goal">até a ruptura</span></div><span class="metric-block__days"><i class="metric-block__day metric-block__day--active"></i><i class="metric-block__day"></i><i class="metric-block__day"></i><i class="metric-block__day"></i><i class="metric-block__day"></i><i class="metric-block__day"></i><i class="metric-block__day"></i></span><span class="metric-block__legend"><span class="metric-block__label">Hoje</span><span class="metric-block__label">7 dias</span></span></div><figcaption>Days</figcaption></figure></div></div>
+
+</div>
+<script>
+(function(){
+  var root=document.getElementById('root');
+  function apply(){
+    var t=(document.documentElement.getAttribute('data-theme')||'futuristic-light').split('-');
+    var style=t[0]||'futuristic',mode=(t[1]==='dark')?'dark':'light';
+    var std=root.querySelector('[data-block="std"]'),gl=root.querySelector('[data-block="glass"]');
+    var useGlass=style==='futuristic'&&!!gl;
+    std.hidden=useGlass; if(gl)gl.hidden=!useGlass;
+    std.setAttribute('data-style',style==='futuristic'?'clean':style);std.setAttribute('data-mode',mode);
+    if(gl){gl.setAttribute('data-style','futuristic');gl.setAttribute('data-mode',mode);}
+  }
+  apply();
+  new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>

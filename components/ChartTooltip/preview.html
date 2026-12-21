@@ -1,0 +1,30 @@
+<!-- @dsCard group="Dados" height=220 subtitle="Chart Tooltip" -->
+<link rel="stylesheet" href="../../dist/zixel-ai.css">
+<style>
+body{margin:0}
+.pv{position:relative;isolation:isolate;padding:24px;min-height:100%;box-sizing:border-box;font-family:"Neue Montreal",ui-sans-serif,system-ui,sans-serif}
+.pv-grid{display:flex;flex-wrap:wrap;gap:24px 28px;align-items:flex-start;position:relative;z-index:1}
+.pv-cell{margin:0;display:flex;flex-direction:column;gap:10px;align-items:flex-start;min-width:0}
+.pv-cell figcaption{order:-1;font-size:12px;line-height:14px;color:var(--content-secondary)}
+.pv[hidden]{display:none!important}
+</style>
+<div id="root">
+<div class="pv theme background plain-bg" data-style="clean" data-mode="light" data-product="vyzio" data-block="std"><div class="pv-grid"><figure class="pv-cell" style=""><div class="chart-tooltip" role="tooltip"><span class="chart-tooltip__title">Quinta, 14 nov</span><div class="chart-tooltip__row"><i class="chart-tooltip__marker" style="background:var(--chart-highlight)"></i><span class="chart-tooltip__label">Faturamento</span><span class="chart-tooltip__value">R$ 96,2 mil</span></div><span class="status-tag status-tag--success" data-vis="Comparison"><span class="icon " aria-hidden="true"><svg viewBox="-24 -960 960 960"><path d="M136-240 80-296 376-594 536-434 744-640H640V-720H880V-480H800V-584L536-320L376-480Z"/></svg></span>+12,4% vs. quinta anterior</span></div><figcaption>Single</figcaption></figure><figure class="pv-cell" style=""><div class="chart-tooltip" role="tooltip"><span class="chart-tooltip__title">Quinta, 14 nov</span><div class="chart-tooltip__row"><i class="chart-tooltip__marker" style="background:var(--chart-categorical-1)"></i><span class="chart-tooltip__label">Batel</span><span class="chart-tooltip__value">R$ 18,4 mil</span></div><div class="chart-tooltip__row"><i class="chart-tooltip__marker" style="background:var(--chart-categorical-2)"></i><span class="chart-tooltip__label">Centro</span><span class="chart-tooltip__value">R$ 15,1 mil</span></div></div><figcaption>Multiple</figcaption></figure></div></div>
+<div class="pv theme background glass-bg" data-style="futuristic" data-mode="light" data-product="vyzio" data-block="glass" hidden><div class="background__wave"></div><div class="pv-grid"><figure class="pv-cell" style=""><div class="chart-tooltip" role="tooltip"><span class="chart-tooltip__title">Quinta, 14 nov</span><div class="chart-tooltip__row"><i class="chart-tooltip__marker" style="background:var(--chart-highlight)"></i><span class="chart-tooltip__label">Faturamento</span><span class="chart-tooltip__value">R$ 96,2 mil</span></div><span class="status-tag status-tag--success" data-vis="Comparison"><span class="icon " aria-hidden="true"><svg viewBox="-24 -960 960 960"><path d="M136-240 80-296 376-594 536-434 744-640H640V-720H880V-480H800V-584L536-320L376-480Z"/></svg></span>+12,4% vs. quinta anterior</span></div><figcaption>Single</figcaption></figure><figure class="pv-cell" style=""><div class="chart-tooltip" role="tooltip"><span class="chart-tooltip__title">Quinta, 14 nov</span><div class="chart-tooltip__row"><i class="chart-tooltip__marker" style="background:var(--chart-categorical-1)"></i><span class="chart-tooltip__label">Batel</span><span class="chart-tooltip__value">R$ 18,4 mil</span></div><div class="chart-tooltip__row"><i class="chart-tooltip__marker" style="background:var(--chart-categorical-2)"></i><span class="chart-tooltip__label">Centro</span><span class="chart-tooltip__value">R$ 15,1 mil</span></div></div><figcaption>Multiple</figcaption></figure></div></div>
+</div>
+<script>
+(function(){
+  var root=document.getElementById('root');
+  function apply(){
+    var t=(document.documentElement.getAttribute('data-theme')||'futuristic-light').split('-');
+    var style=t[0]||'futuristic',mode=(t[1]==='dark')?'dark':'light';
+    var std=root.querySelector('[data-block="std"]'),gl=root.querySelector('[data-block="glass"]');
+    var useGlass=style==='futuristic'&&!!gl;
+    std.hidden=useGlass; if(gl)gl.hidden=!useGlass;
+    std.setAttribute('data-style',style==='futuristic'?'clean':style);std.setAttribute('data-mode',mode);
+    if(gl){gl.setAttribute('data-style','futuristic');gl.setAttribute('data-mode',mode);}
+  }
+  apply();
+  new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>

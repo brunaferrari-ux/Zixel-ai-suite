@@ -1,0 +1,3 @@
+# Ícones
+
+Material Symbols Sharp (estilo Sharp, preenchido, peso 400, tamanho óptico 24), em SVG, mais o símbolo da Zal.ia (`zalia.svg`). Os arquivos têm tinta `#2b2b2b` (content-default no claro); no código o ícone é um SVG inline com `fill: currentColor` e herda a cor do texto (`content-default`, `content-secondary` ou `content-inverse` sobre `surface-inverse`). Tamanhos: 20 px em botões, campos e menus; 18 px em abas; 14 px em tags e no ordenar da tabela. Use só ícones deste conjunto ou do Material Symbols Sharp com essas mesmas configurações; não use o tamanho óptico 48, que tem traço fino demais e fica cinza ao lado do texto. Nada de emoji.

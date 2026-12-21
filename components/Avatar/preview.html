@@ -1,0 +1,30 @@
+<!-- @dsCard group="Navegação" height=220 subtitle="Avatar" -->
+<link rel="stylesheet" href="../../dist/zixel-ai.css">
+<style>
+body{margin:0}
+.pv{position:relative;isolation:isolate;padding:24px;min-height:100%;box-sizing:border-box;font-family:"Neue Montreal",ui-sans-serif,system-ui,sans-serif}
+.pv-grid{display:flex;flex-wrap:wrap;gap:24px 28px;align-items:flex-start;position:relative;z-index:1}
+.pv-cell{margin:0;display:flex;flex-direction:column;gap:10px;align-items:flex-start;min-width:0}
+.pv-cell figcaption{order:-1;font-size:12px;line-height:14px;color:var(--content-secondary)}
+.pv[hidden]{display:none!important}
+</style>
+<div id="root">
+<div class="pv theme background plain-bg" data-style="clean" data-mode="light" data-product="vyzio" data-block="std"><div class="pv-grid"><figure class="pv-cell" style=""><span class="avatar avatar--24">MS</span><figcaption>Initials · 24</figcaption></figure><figure class="pv-cell" style=""><span class="avatar avatar--32">MS</span><figcaption>Initials · 32</figcaption></figure><figure class="pv-cell" style=""><span class="avatar avatar--40">MS</span><figcaption>Initials · 40</figcaption></figure><figure class="pv-cell" style=""><span class="avatar avatar--24 avatar--icon"><span class="icon " aria-hidden="true"><svg viewBox="-24 -984 960 960"><path d="M480-480Q414-480 367-527Q320-574 320-640Q320-706 367-753Q414-800 480-800Q546-800 593-753Q640-706 640-640Q640-574 593-527Q546-480 480-480ZM160-160V-272Q160-306 177.5-334.5Q195-363 224-378Q286-409 350-424.5Q414-440 480-440Q546-440 610-424.5Q674-409 736-378Q765-363 782.5-334.5Q800-306 800-272V-160Z"/></svg></span></span><figcaption>Icon · 24</figcaption></figure><figure class="pv-cell" style=""><span class="avatar avatar--32 avatar--icon"><span class="icon " aria-hidden="true"><svg viewBox="-24 -984 960 960"><path d="M480-480Q414-480 367-527Q320-574 320-640Q320-706 367-753Q414-800 480-800Q546-800 593-753Q640-706 640-640Q640-574 593-527Q546-480 480-480ZM160-160V-272Q160-306 177.5-334.5Q195-363 224-378Q286-409 350-424.5Q414-440 480-440Q546-440 610-424.5Q674-409 736-378Q765-363 782.5-334.5Q800-306 800-272V-160Z"/></svg></span></span><figcaption>Icon · 32</figcaption></figure><figure class="pv-cell" style=""><span class="avatar avatar--40 avatar--icon"><span class="icon " aria-hidden="true"><svg viewBox="-24 -984 960 960"><path d="M480-480Q414-480 367-527Q320-574 320-640Q320-706 367-753Q414-800 480-800Q546-800 593-753Q640-706 640-640Q640-574 593-527Q546-480 480-480ZM160-160V-272Q160-306 177.5-334.5Q195-363 224-378Q286-409 350-424.5Q414-440 480-440Q546-440 610-424.5Q674-409 736-378Q765-363 782.5-334.5Q800-306 800-272V-160Z"/></svg></span></span><figcaption>Icon · 40</figcaption></figure></div></div>
+
+</div>
+<script>
+(function(){
+  var root=document.getElementById('root');
+  function apply(){
+    var t=(document.documentElement.getAttribute('data-theme')||'futuristic-light').split('-');
+    var style=t[0]||'futuristic',mode=(t[1]==='dark')?'dark':'light';
+    var std=root.querySelector('[data-block="std"]'),gl=root.querySelector('[data-block="glass"]');
+    var useGlass=style==='futuristic'&&!!gl;
+    std.hidden=useGlass; if(gl)gl.hidden=!useGlass;
+    std.setAttribute('data-style',style==='futuristic'?'clean':style);std.setAttribute('data-mode',mode);
+    if(gl){gl.setAttribute('data-style','futuristic');gl.setAttribute('data-mode',mode);}
+  }
+  apply();
+  new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>

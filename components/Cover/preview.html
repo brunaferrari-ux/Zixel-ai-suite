@@ -1,0 +1,42 @@
+<!-- @dsCard height=288 -->
+<link rel="stylesheet" href="../../dist/zixel-ai.css">
+<style>
+html,body{margin:0;height:100%;background:var(--background-page,#ffffff)}
+.cv{position:relative;width:960px;height:288px;overflow:hidden;background:var(--background-page,#ffffff);font-family:"Neue Montreal",ui-sans-serif,system-ui,sans-serif}
+.cv svg{position:absolute;inset:0}
+.ink{fill:var(--surface-inverse,#111111)}
+.cut{fill:var(--background-page,#ffffff)}
+.vy{fill:var(--vyzio-primary,#83c6f5)}
+.tx{fill:var(--taxz-primary,#f3c479)}
+.za{fill:var(--zalia-primary,#ed80ef)}
+.ge{fill:var(--geniuz-primary,#fbe684)}
+.r24{rx:var(--radius-24,24px)}
+.r4{rx:var(--radius-4,4px)}
+.pill{rx:44px}
+.tb{position:absolute;left:40px;bottom:36px;max-width:440px}
+.nm{margin:0;font-size:88px;line-height:.95;font-weight:500;letter-spacing:-.02em;color:var(--content-default,#2b2b2b)}
+.tg{margin:12px 0 0;font-size:14px;line-height:17px;color:var(--content-secondary,#666666)}
+</style>
+<div class="cv">
+<svg width="960" height="288" viewBox="0 0 960 288" aria-hidden="true">
+<!--
+blocks: surface-inverse slab 336x176 (bleeds top/right) · vyzio-primary pill 224x88 · taxz-primary 120x88 radius-24 · zalia-primary pill 104x88 · geniuz-primary 64x64 radius-4
+arrangement: one tall ink slab top-right with product-coloured satellites along the bottom edge, all right of x=480
+pattern: pixel grid cut out of the slab (8x5 squares) — "o pixel é a origem; as curvas trazem a modernização": square pixels above, pills below
+steps and radii: space-16 squares at space-24 pitch (gap space-8), radius-4, radius-24, radius-full (half of 88 = 44)
+-->
+<rect class="ink" x="624" y="-8" width="344" height="184"/>
+<g class="cut">
+<rect x="656" y="24" width="16" height="16"/><rect x="680" y="24" width="16" height="16"/><rect x="704" y="24" width="16" height="16"/><rect x="728" y="24" width="16" height="16"/><rect x="752" y="24" width="16" height="16"/><rect x="776" y="24" width="16" height="16"/><rect x="800" y="24" width="16" height="16"/><rect x="824" y="24" width="16" height="16"/>
+<rect x="656" y="48" width="16" height="16"/><rect x="680" y="48" width="16" height="16"/><rect x="704" y="48" width="16" height="16"/><rect x="728" y="48" width="16" height="16"/><rect x="752" y="48" width="16" height="16"/><rect x="776" y="48" width="16" height="16"/><rect x="800" y="48" width="16" height="16"/>
+<rect x="656" y="72" width="16" height="16"/><rect x="680" y="72" width="16" height="16"/><rect x="704" y="72" width="16" height="16"/><rect x="728" y="72" width="16" height="16"/><rect x="752" y="72" width="16" height="16"/>
+<rect x="656" y="96" width="16" height="16"/><rect x="680" y="96" width="16" height="16"/><rect x="704" y="96" width="16" height="16"/>
+<rect x="656" y="120" width="16" height="16"/>
+</g>
+<rect class="ge r4" x="544" y="104" width="64" height="64"/>
+<rect class="vy pill" x="480" y="208" width="224" height="88"/>
+<rect class="tx r24" x="720" y="208" width="120" height="88"/>
+<rect class="za pill" x="856" y="208" width="112" height="88"/>
+</svg>
+<div class="tb"><p class="nm">Zixel<br>AI Suite</p><p class="tg">Uma base. Vários produtos. Todos Zetti.</p></div>
+</div>
