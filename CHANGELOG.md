@@ -2,6 +2,12 @@
 
 Como as versões são numeradas: ver [GOVERNANCA.md](GOVERNANCA.md#5-versões). Enquanto o número começar com 0, tudo pode mudar.
 
+## 0.5 · POC (dezembro de 2026)
+
+**Mudou**
+- App Header fixo: ao rolar, o header fica parado no topo e só o corpo da página rola, por baixo dele. Os 32 px entre o header e o corpo (`space-layout-gap`) viram uma faixa de fade, feita com máscara, que funciona em qualquer fundo. O projeto inicial e o Vyzio foram ajustados.
+- A regra entrou no guia de telas, no README do App Header e nas instruções para IA (`AGENTS.md`).
+
 ## 0.4 · POC (dezembro de 2026)
 
 **Corrigiu**

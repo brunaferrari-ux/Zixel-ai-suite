@@ -48,6 +48,7 @@ No código: troque `/` por `-` e use `var(--…)`, por exemplo `var(--space-app-
 - **Tema na barra ou nas configurações.** O produto escolhe uma das duas formas e usa a mesma em todas as telas. Sem os botões, o tema fica no User Menu (Tema escuro) e em Configurações.
 - **Navegação pela quantidade de áreas.** Até 5 áreas: Top Navigation no centro. 6 ou mais: sem Top Navigation; as áreas vão para o Side Menu.
 - **Sem fundo próprio.** Os itens ficam direto sobre o plano de fundo da página.
+- **Fixo no topo, com fade.** Ao rolar, o header fica parado e só o corpo da página rola, por baixo dele. O espaço de 32 entre o header e o corpo (`space-layout-gap`) vira uma faixa de fade (máscara no corpo, de transparente a opaco), para o conteúdo sumir aos poucos antes de encostar no header. Não use fundo nem sombra no header para isso.
 - **Login e telas de acesso não têm App Header.** Os botões de estilo e de modo ficam no canto de cima à direita, no mesmo lugar.
 
 ## Nomes no código e no Figma

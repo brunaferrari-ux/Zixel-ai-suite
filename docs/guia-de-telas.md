@@ -57,6 +57,7 @@ Até 5 áreas
   - **Botões de tema (Show theme buttons):** estilo (paleta) e modo (sol/lua), Icon Button Secondary (Glass no Futuristic). O produto escolhe: **ou ficam na barra, ou ficam só no menu do usuário e em Configurações**. A escolha vale para todas as telas do produto.
   - **Usuário:** o User Menu (avatar), sempre o último item. É o único item obrigatório.
 - A barra tem 48 de altura e fica no topo. A largura é a mesma do corpo da página (`size-page-max`), centralizada: 1440 sem Side Menu e 1772 com Side Menu ou Chat History (300 + 32 + 1440). Assim o logo alinha com o menu. Em telas menores, fica entre as margens da página.
+- **O header é fixo.** Ao rolar a página, ele fica parado no topo e só o corpo (menu lateral + conteúdo) rola, por baixo dele. O espaço de 32 entre o header e o corpo (`space-layout-gap`) vira uma faixa de fade: o conteúdo some aos poucos antes de encostar no header. O fade é uma máscara no corpo, então funciona em qualquer fundo, estilo e modo. Não coloque fundo nem sombra no header para esconder o conteúdo. O projeto inicial já faz isso.
 
 **Configuração da página (igual em todos os produtos):**
 1. App Header no topo, com 24 de margem em cima e 48 nas laterais.
@@ -70,7 +71,7 @@ Até 5 áreas
 
 **Página:**
 - Margem `space-page-margin-x` (48) nas laterais e `space-page-margin-top` (24) no topo.
-- 32 entre o menu lateral e o conteúdo, e entre a barra superior e o corpo.
+- 32 entre o menu lateral e o conteúdo, e entre a barra superior e o corpo. Essa faixa de 32 é a do fade quando a página rola (o header é fixo).
 - O conteúdo vai até `size-content-max` (1440 px). O header e o corpo vão até `size-page-max`: 1440 sem menu lateral, 1772 com ele, sempre centralizados.
 - Título da página em `display-26-medium`. As ações da página ficam à direita do título, na mesma linha.
 - 24 entre seções e 16 entre itens de grade (`space-grid-gap`).

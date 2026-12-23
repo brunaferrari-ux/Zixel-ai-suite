@@ -28,6 +28,14 @@ body.has-panel .app{padding-right:calc(var(--size-panel) + var(--space-section-g
 .user-menu__back:hover{background:var(--surface-container-hover)}
 .user-menu__back .icon{width:20px;height:20px;color:var(--content-secondary)}
 .app-body{display:flex;gap:var(--space-layout-gap);align-items:flex-start;flex:1}
+/* Header fixo: só o corpo da página rola, por baixo do header.
+   O espaço entre o header e o corpo (space-layout-gap) vira a faixa de fade:
+   o conteúdo some aos poucos antes de encostar no header, em qualquer fundo. */
+.app{height:100vh;overflow:hidden;padding-bottom:0;gap:0}
+.app>.app-header{flex:none}
+.app>.app-body{min-height:0;overflow-y:auto;overflow-x:hidden;width:auto;max-width:none;margin-inline:calc(var(--space-page-margin-x) * -1);padding:var(--space-layout-gap) max(var(--space-page-margin-x),calc((100% - var(--size-page-max)) / 2 + var(--space-page-margin-x))) var(--dimension-48);-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 var(--space-layout-gap));mask-image:linear-gradient(to bottom,transparent 0,#000 var(--space-layout-gap))}
+.app-body .app-side{top:var(--space-layout-gap)}
+
 .app-side{width:var(--size-sidebar);flex:none;display:flex;flex-direction:column;align-items:center;gap:var(--space-layout-gap);position:sticky;top:var(--space-page-margin-top)}
 .app-side.is-collapsed{width:46px}
 .app-side .side-menu{width:100%}
@@ -87,7 +95,7 @@ from{opacity:0;transform:translateY(8px)}
 }
 @media (max-width:1180px){.module{grid-column:span max(6,var(--span))}
 }
-@media (max-width:980px){.app{padding:var(--dimension-16) var(--dimension-16) var(--space-layout-gap)}
+@media (max-width:980px){.app{padding:var(--dimension-16) var(--dimension-16) 0}.app>.app-body{margin-inline:calc(var(--dimension-16) * -1);padding:var(--space-layout-gap) var(--dimension-16) var(--space-layout-gap)}
 .module{grid-column:span 12}
 .app-side{display:none}
 .top-navigation .top-navigation__item{padding:0 var(--dimension-10)}

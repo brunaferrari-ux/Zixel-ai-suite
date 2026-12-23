@@ -34,6 +34,7 @@ O **Vyzio** (`exemplos/vyzio/`) é só **referência** de telas montadas. O que 
 4. **Tema no contêiner da tela, nunca no componente:** `class="theme"` com `data-style` (futuristic, modern ou clean), `data-mode` (light ou dark) e `data-product`. Um estilo só por tela; nunca misture Glass e Default.
 5. **Fundo:** `class="theme background"` no contêiner da tela. Nunca desenhe outro fundo.
 6. **Página:** margens de 48 nas laterais e 24 no topo; 32 entre o header e o corpo e entre o menu e o conteúdo; conteúdo até 1440, centralizado. O header segue a mesma largura máxima.
+   **Header fixo:** ao rolar, o header fica parado e só o corpo rola, por baixo dele; os 32 entre o header e o corpo viram um fade (máscara no corpo). Sem fundo nem sombra no header. O projeto inicial já faz isso: não refaça a casca.
 7. **Navegação:** até 5 áreas, Top Navigation; 6 ou mais, só Side Menu. Side Menu sempre à esquerda; Drawer e chat abrem pela direita.
 8. **Header, à direita, sempre nesta ordem:** loja (se houver) · estilo · modo · usuário. O usuário é sempre o último.
 9. **Botões:** um Primary por área, na ponta direita. Secondary vira Glass no Futuristic. Texto começa com verbo.
