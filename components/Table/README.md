@@ -12,7 +12,7 @@ Tabela de dados como no Figma (Relatórios): cabeçalho com ordenação, linhas 
 - **Cabeçalho:** 44 · padding 8 12 · gap 4 · Body 14 Medium · content/default
 - **Ordenar:** ícone swap_vert 14
 - **Cartão · Glass:** surface/glass + efeito de vidro · sem borda · padding 20 · raio 24
-- **Cartão · Default:** surface/container (branco) · borda 1 stroke/container · sombra 32 · raio 24
+- **Cartão · Default:** surface/container (branco) · borda 1 stroke/container · sombra `Effect/Shadow` (`effect-style-shadow`, escura no modo escuro) · raio 24
 - **Cabeçalho · Glass:** surface/glass-table-header (branco sólido sobre o vidro) · sem raio
 - **Cabeçalho · Default:** surface/table-header (#F1F1F1) · sem raio
 - **Linha:** 44 · divisória 1 no topo (stroke/divider)

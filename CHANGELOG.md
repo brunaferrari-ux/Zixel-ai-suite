@@ -2,6 +2,11 @@
 
 Como as versões são numeradas: ver [GOVERNANCA.md](GOVERNANCA.md#5-versões). Enquanto o número começar com 0, tudo pode mudar.
 
+## 0.4 · POC (dezembro de 2026)
+
+**Corrigiu**
+- Tabela no Modern e no Clean, modo escuro: a sombra do cartão usava a cor clara e parecia um brilho em volta da tabela. Agora usa `effect-style-shadow`, que fica escura no modo escuro, como no Figma.
+
 ## 0.3 · POC (dezembro de 2026)
 
 **Mudou**
