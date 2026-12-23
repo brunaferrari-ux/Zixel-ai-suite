@@ -38,6 +38,7 @@ O **Vyzio** (`exemplos/vyzio/`) é só **referência** de telas montadas. O que 
 8. **Header, à direita, sempre nesta ordem:** loja (se houver) · estilo · modo · usuário. O usuário é sempre o último.
 9. **Botões:** um Primary por área, na ponta direita. Secondary vira Glass no Futuristic. Texto começa com verbo.
 10. **Modais** sempre com fundo sólido; o X a 20 do topo e 20 da direita.
+    **Toasts e snackbars** sempre no topo, à direita, a 24 px das bordas da tela, dentro de `.toast-region`, e na variante Default (fundo sólido), em todos os estilos. Nunca embaixo nem centralizados.
 11. **Ícones:** Material Symbols Sharp (FILL 1, peso 400, tamanho óptico 24), de `dist/icones.js`, na cor do texto. O símbolo da Zal.ia só em pontos de IA.
 12. **Textos** em português do Brasil, curtos, só a primeira letra maiúscula, números no formato brasileiro, sem emoji.
 13. **Acessibilidade:** WCAG AA; tudo pelo teclado; botão só com ícone tem `aria-label`.

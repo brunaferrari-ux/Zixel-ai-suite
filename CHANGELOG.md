@@ -2,6 +2,19 @@
 
 Como as versões são numeradas: ver [GOVERNANCA.md](GOVERNANCA.md#5-versões). Enquanto o número começar com 0, tudo pode mudar.
 
+## 0.3 · POC (dezembro de 2026)
+
+**Mudou**
+- Toast: sempre na variante Default (fundo sólido), em todos os estilos, inclusive no Futuristic. No Futuristic o fundo usa `surface-base`, porque `surface-container` é translúcido.
+- Toast: sempre no topo, à direita, a 24 px das bordas da tela, por cima do App Header. Nunca embaixo nem centralizado. O projeto inicial e o Vyzio foram ajustados.
+
+**Entrou**
+- `.toast-region`: contêiner já posicionado para os toasts (topo, à direita, `dimension-24`), com `space-stack-related` entre eles.
+- A regra dos toasts no README do Toast, no guia de telas e nas instruções para IA (`AGENTS.md`).
+
+**Em aberto**
+- No Figma, a variante Default do Toast usa `surface/container`, que é translúcido no Futuristic. Trocar para `surface/base`.
+
 ## 0.2 · POC (dezembro de 2026)
 
 **Mudou**

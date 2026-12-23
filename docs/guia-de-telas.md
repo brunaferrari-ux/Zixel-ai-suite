@@ -144,7 +144,7 @@ Até 5 áreas
 ## 5. Qual componente usar
 
 **Feedback:**
-- **Toast:** confirma uma ação que acabou de acontecer e some sozinho.
+- **Toast:** confirma uma ação que acabou de acontecer e some sozinho. Sempre no topo, à direita, a 24 px das bordas da tela (contêiner `.toast-region`), na variante Default (fundo sólido), em todos os estilos.
 - **Inline Alert:** uma situação da área que precisa ficar visível.
 - **Confirm Dialog:** antes de algo irreversível.
 - **Empty State:** quando não há dados.

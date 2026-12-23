@@ -5,7 +5,7 @@ Toast da AI Suite.
 ## Propriedades
 
 - **Type:** Success, Zal.ia, Warning, Information, Persistent error.
-- **Variant:** Default e Glass. A tela escolhe: Glass no estilo Futuristic, Default no Modern e no Clean.
+- **Variant:** Default e Glass. Use sempre a Default (fundo sólido), em todos os estilos, inclusive no Futuristic. A Glass fica só como referência.
 
 ## Especificações
 
@@ -18,6 +18,8 @@ Toast da AI Suite.
 - **Fechar:** Icon Button terciário · 32
 - **Barra:** 3
 - **Tempo:** 5 s · 8 s com ação
+- **Posição:** sempre no topo, à direita, a 24 px da borda de cima e da borda direita da tela (`dimension-24`), por cima do App Header. Use o contêiner `.toast-region`. Vários toasts empilham para baixo, com `space-stack-related` entre eles.
+- **Fundo:** `surface-base` com o efeito `Effect/Shadow` (`effect-style-shadow`). No Futuristic, `surface-container` é translúcido, por isso o toast usa `surface-base`.
 
 ## Tokens
 
@@ -39,6 +41,8 @@ No código: troque `/` por `-` e use `var(--…)`, por exemplo `var(--space-icon
 
 ## Diretrizes
 
+- **Sempre no topo, à direita, a 24 px das bordas.** Toasts e snackbars nunca aparecem embaixo da tela, nem centralizados.
+- **Sempre sólido.** Use a variante Default em todos os estilos; a Glass não é usada em toasts.
 - **Pausa no hover.** Passar o mouse ou focar pausa a barra.
 - **Erro não some.** Erros que pedem ação não têm barra.
 
@@ -54,5 +58,7 @@ No código: troque `/` por `-` e use `var(--…)`, por exemplo `var(--space-icon
 Marcação HTML dentro de um contêiner `.theme` com `data-style` (`futuristic`, `modern`, `clean`), `data-mode` (`light`, `dark`) e `data-product` (`zetti`, `vyzio`, `taxz`, `geniuz`, `zalia`, `bit`), com `dist/zixel-ai.css` carregado. Os textos e dados são seus; os ícones são Material Symbols Sharp em SVG.
 
 ```html
+<div class="toast-region" aria-live="polite">
 <div class="toast surface"><div class="toast__content"><span class="toast__status-icon" style="color:var(--content-feedback-success)"><span class="icon " aria-hidden="true"><svg>…</svg></span></span><div class="toast__texts"><div class="toast__title">Dashboard salvo</div><div class="toast__description">A nova ordem já vale para você.</div></div><button type="button" class="button button--tertiary icon-button" aria-label="Fechar" title="Fechar"><span class="icon " aria-hidden="true"><svg>…</svg></span></button></div><div class="toast__timer-bar"><i class="toast__progress" style="background:var(--content-feedback-success)"></i></div></div>
+</div>
 ```
