@@ -37,6 +37,7 @@ No código: troque `/` por `-` e use `var(--…)`, por exemplo `var(--space-tab-
 ## Diretrizes
 
 - **Ativa sem cor de produto.** O indicador usa o preto/branco invertido, como o item ativo da Top Navigation.
+- **Status opcional.** Quando a aba é um item que pode estar ativo ou inativo (um produto, por exemplo), use o Badge Dot Success ou Warning depois do texto, e uma legenda embaixo do card das abas: "Legenda:" + os mesmos Dots com Ativo e Inativo, em Body 12, `content-secondary`, alinhada ao texto do card (`space-card-padding`), a `space-stack-related` do card.
 - **Contador opcional.** Show count liga o Badge Subtle, na cor suave do produto.
 
 ## Nomes no código e no Figma

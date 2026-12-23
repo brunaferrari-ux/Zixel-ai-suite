@@ -2,6 +2,12 @@
 
 Como as versões são numeradas: ver [GOVERNANCA.md](GOVERNANCA.md#5-versões). Enquanto o número começar com 0, tudo pode mudar.
 
+## 0.6 · POC (dezembro de 2026)
+
+**Entrou (aguarda validação da UX)**
+- Badge Dot com os tons Success e Warning, para status: verde para ativo e amarelo para inativo (`.badge--dot.badge--success` e `.badge--dot.badge--warning`). Sempre com legenda na tela.
+- No README do Tab: o status de um item na aba (Badge Dot depois do texto) e a legenda embaixo do card das abas.
+
 ## 0.5 · POC (dezembro de 2026)
 
 **Mudou**

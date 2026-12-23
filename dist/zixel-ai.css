@@ -783,3 +783,7 @@ button.field__container{cursor:pointer}
 /* Área dos toasts: no topo, à direita, a 24 px das bordas da tela */
 .toast-region{position:fixed;top:var(--dimension-24);right:var(--dimension-24);z-index:90;display:flex;flex-direction:column;gap:var(--space-stack-related);pointer-events:none}
 .toast-region>*{pointer-events:auto}
+
+/* Badge Dot com tom de status (NOVO, aguarda validação da UX): verde para ativo, amarelo para inativo */
+.badge--dot.badge--success{background:var(--content-feedback-success)}
+.badge--dot.badge--warning{background:var(--content-feedback-warning)}

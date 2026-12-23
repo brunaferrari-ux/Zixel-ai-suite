@@ -5,7 +5,7 @@ Contador ou ponto para chamar atenção, como nas notificações ou ao lado de u
 ## Propriedades
 
 - **Type:** Count, Dot.
-- **Tone:** Strong, Subtle.
+- **Tone:** Strong, Subtle. **Novo (aguarda validação da UX):** Success e Warning, só no Dot, para status (`.badge--dot.badge--success`, `.badge--dot.badge--warning`).
 
 ## Especificações
 
@@ -34,6 +34,7 @@ No código: troque `/` por `-` e use `var(--…)`, por exemplo `var(--space-badg
 ## Diretrizes
 
 - **Acima de 99, 99+.** O número nunca passa de três caracteres.
+- **Dot de status com legenda.** O Dot Success (verde, ativo) e o Dot Warning (amarelo, inativo) marcam o status de um item, como um produto numa aba. Sempre com uma legenda na tela ("Legenda: ● Ativo ● Inativo"), porque a cor sozinha não explica. Cada Dot tem `aria-label` com o status. Item que nunca foi adicionado não aparece.
 - **Strong chama, Subtle informa.** Strong para o que pede atenção (notificações). Subtle para contagens dentro de abas e filtros.
 
 ## Nomes no código e no Figma
