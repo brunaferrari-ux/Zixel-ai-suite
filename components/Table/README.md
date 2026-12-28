@@ -62,6 +62,7 @@ No código: troque `/` por `-` e use `var(--…)`, por exemplo `var(--space-sele
 
 ## Diretrizes
 
+- **Tabela de lista (com barra de filtros e paginação).** Padding do cartão `space-table-card-padding` (24). Entre a barra de filtros, a tabela e a paginação, `space-toolbar-content-gap` (16). Dentro da barra, entre os campos e os botões, `space-toolbar-gap` (8). O `space-table-card-gap` (8) é só entre o título do cartão e a tabela; não use entre a barra de filtros e a tabela. O `space-table-card-report-padding` (20) é só da variante Report; não use em tabela de lista.
 - **Cabeçalho do mesmo tamanho do conteúdo, em preto.** Títulos das colunas em 14 Medium e content/default (preto), o mesmo tamanho e a mesma cor das linhas. Nunca cinza nem menor. A hierarquia vem do peso (Medium) e da divisória.
 - **Divisória de colunas.** Opcional: use em tabelas com muitas colunas de números, para guiar a leitura na vertical.
 - **Seleção na cor do produto.** As células selecionadas e a Somatória usam a cor do produto: suporte clara no fundo e primária forte na borda tracejada e no rótulo. No Vyzio fica azul, como no Figma.

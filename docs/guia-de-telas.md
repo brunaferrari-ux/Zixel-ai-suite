@@ -204,6 +204,7 @@ Até 5 áreas
 - **Cabeçalho:** padding 20 48 0 24. Os 48 à direita reservam o espaço do X, para o título quebrar antes e nunca passar por baixo dele.
 - **Todo modal novo segue este mesmo cabeçalho.** Não crie outra posição, tamanho ou cor para o X.
 - Botões no rodapé, à direita: **[Cancelar] [Ação principal]**.
+- **Corpo:** padding de cima `space-dialog-body-padding-top`, laterais `space-dialog-body-padding-x` (24). Embaixo, `space-dialog-body-padding-bottom` (8) só quando há rodapé, porque o rodapé completa o espaço. **Modal sem rodapé** (uma escolha que já fecha o modal, por exemplo): o corpo usa embaixo o mesmo valor das laterais (`space-dialog-body-padding-x`, 24).
 
 ### 5.3 Campos desativados
 
@@ -228,6 +229,8 @@ Até 5 áreas
 
 ### 5.5 Tabelas e paginação
 
+- **Tabela de lista (com barra de filtros e paginação).** Padding do cartão `space-table-card-padding` (24). Entre a barra de filtros, a tabela e a paginação, `space-toolbar-content-gap` (16). Dentro da barra, entre os campos e os botões, `space-toolbar-gap` (8). O `space-table-card-gap` (8) é só entre o título do cartão e a tabela; não use entre a barra de filtros e a tabela. O `space-table-card-report-padding` (20) é só da variante Report; não use em tabela de lista.
+- **Card com abas (detalhe de um item).** Padding `space-card-padding` (24). Entre a linha das abas e o conteúdo, `space-section-gap` (24). Na linha das abas, entre as abas e os botões, `space-card-gap` (16).
 - **Cabeçalho da tabela:** texto preto (`content-default`), no mesmo tamanho e tipografia do resto da tabela (`body-14-medium`). Nunca cinza nem menor.
 - **Divisória de colunas:** opcional, para tabelas com muitas colunas de números.
 - **Paginação:** fica à direita, embaixo da tabela. Quando o usuário precisa escolher quantos itens vê, use a variante **With page size**: "Itens por página" com um Dropdown em pílula (10, 20, 50 ou 100) e o intervalo ("1–20 de 356") à esquerda, e a paginação à direita.
@@ -310,3 +313,7 @@ Até 5 áreas
 - [ ] A tela testada no claro e no escuro.
 - [ ] A largura redimensiona sem quebrar: os filhos que ocupam a largura toda estão em Fill.
 - [ ] No Figma, conferido pelo desenho exportado, e não só pelas propriedades.
+- [ ] **Conferência numérica entre código e Figma:** quando a mesma tela existe nos dois, meça o padding e o gap de cada contêiner (página, corpo, cabeçalho, KPIs, cartão, barra de filtros, tabela, paginação, modal) nos dois lados e confirme que usam o mesmo token. A imagem sozinha não mostra uma diferença de 8 para 16.
+- [ ] Nenhum token de outra variante usado fora dela (por exemplo, o padding da tabela Report numa tabela de lista).
+- [ ] Ícone trocado dentro de um botão usa a mesma cor do texto do botão.
+- [ ] Sem contêiner sobrando: frame com um filho só, sem padding, fundo, borda ou função.

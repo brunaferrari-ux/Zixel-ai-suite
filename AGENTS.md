@@ -30,6 +30,8 @@ O **Vyzio** (`exemplos/vyzio/`) é só **referência** de telas montadas. O que 
    2. token de layout (`--space-page-margin-x`, `--space-section-gap`, `--space-grid-gap`, `--space-card-padding`, `--space-page-header-gap`, `--space-actions-gap`, `--space-toolbar-gap`, `--space-form-field-gap`…);
    3. só se nenhum servir, o primitivo (`--dimension-*`, `--radius-*`), avisando o que faltou.
    Priorize sempre o semântico, mesmo quando o número do primitivo bate.
+   Use o token do **caso certo**: tabela de lista (barra de filtros + tabela + paginação) usa `space-table-card-padding` (24) e `space-toolbar-content-gap` (16) entre as partes; `space-table-card-gap` (8) é só entre título e tabela, e o padding de Report (20) é só da variante Report. Modal sem rodapé usa embaixo o mesmo padding das laterais (24).
+   **Confira por número, não só pela imagem:** quando a tela existe no código e no Figma, meça padding e gap de cada contêiner nos dois e confirme o mesmo token (ver a conferência em `docs/guia-de-telas.md`, seção 10).
 3. **Grid de 4** no que se vê. Controles com 44 de altura.
 4. **Tema no contêiner da tela, nunca no componente:** `class="theme"` com `data-style` (futuristic, modern ou clean), `data-mode` (light ou dark) e `data-product`. Um estilo só por tela; nunca misture Glass e Default.
 5. **Fundo:** `class="theme background"` no contêiner da tela. Nunca desenhe outro fundo.

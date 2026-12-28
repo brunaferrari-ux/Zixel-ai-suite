@@ -2,6 +2,14 @@
 
 Como as versões são numeradas: ver [GOVERNANCA.md](GOVERNANCA.md#5-versões). Enquanto o número começar com 0, tudo pode mudar.
 
+## 0.7 · POC (dezembro de 2026)
+
+**Mudou (documentação e instruções para IA)**
+- Tabela de lista: padding `space-table-card-padding` (24) e `space-toolbar-content-gap` (16) entre a barra de filtros, a tabela e a paginação. O `space-table-card-gap` (8) fica só entre o título e a tabela, e o padding de Report (20) só na variante Report. Regra no README do Table, no guia de telas e no `AGENTS.md`.
+- Card com abas: `space-section-gap` (24) entre as abas e o conteúdo.
+- Modal sem rodapé: o corpo usa embaixo o mesmo padding das laterais (24).
+- Conferência antes de entregar: medir padding e gap no código e no Figma e comparar os tokens, conferir o ícone dentro dos botões e procurar contêineres sobrando.
+
 ## 0.6 · POC (dezembro de 2026)
 
 **Entrou (aguarda validação da UX)**
