@@ -1,6 +1,6 @@
-# Proposta: alturas de linha do texto no grid de 4
+# Alturas de linha do texto no grid de 4
 
-**Situação:** proposta, aguarda a UX. Nada disto foi aplicado.
+**Situação:** aplicada na 0.11, aprovada pela UX. A linha de duas linhas da tabela ficou em 60, sem gap entre as duas linhas de texto.
 
 ## O problema
 
@@ -17,7 +17,7 @@ As alturas de linha do DS são 120% do tamanho da letra. Nenhuma é múltipla de
 
 A altura fixa por token (já aplicada na linha da tabela) resolve caixa por caixa. Esta proposta resolve na origem.
 
-## A proposta
+## O que mudou
 
 | Estilo | Hoje | Proposta |
 | --- | --- | --- |

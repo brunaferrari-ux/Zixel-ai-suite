@@ -2,6 +2,14 @@
 
 Como as versões são numeradas: ver [GOVERNANCA.md](GOVERNANCA.md#5-versões). Enquanto o número começar com 0, tudo pode mudar.
 
+## 0.11 · POC (dezembro de 2026)
+
+**Mudou (tipografia no grid de 4)**
+- Alturas de linha: 32 com 40, 26 com 32, 22 com 28, 18 e 16 com 24, 14 com 20, 12 com 16, 10 com 12. Nos tokens, no CSS e nas variáveis `Line Height/Default/*` da biblioteca do Figma (os estilos de texto seguem as variáveis).
+- Linha de duas linhas na tabela: 60, sem gap entre o texto e a descrição.
+- Célula da tabela sem padding vertical: o conteúdo fica centralizado pela altura fixa da linha (antes a divisória de 1 px empurrava a linha para 45 e 61).
+- Status Tag passa a ter 24 e campo com rótulo 64, sem altura fixa.
+
 ## 0.10 · POC (dezembro de 2026)
 
 **Corrigiu (grid de 4)**
