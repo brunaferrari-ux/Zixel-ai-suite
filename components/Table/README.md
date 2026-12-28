@@ -15,7 +15,8 @@ Tabela de dados como no Figma (Relatórios): cabeçalho com ordenação, linhas 
 - **Cartão · Default:** surface/container (branco) · borda 1 stroke/container · sombra `Effect/Shadow` (`effect-style-shadow`, escura no modo escuro) · raio 24
 - **Cabeçalho · Glass:** surface/glass-table-header (branco sólido sobre o vidro) · sem raio
 - **Cabeçalho · Default:** surface/table-header (#F1F1F1) · sem raio
-- **Linha:** 44 · divisória 1 no topo (stroke/divider)
+- **Linha:** altura fixa `size-table-row` (44) · divisória 1 no topo (stroke/divider) · conteúdo centralizado na vertical
+- **Linha com duas linhas de texto** (nome e CNPJ, data e hora): altura fixa `size-table-row-two-lines` (60). Marque a célula com `.table__cell-stack` e a descrição com `.table__cell-description`. Nunca deixe a linha crescer pelo conteúdo: Body 14 (17) + 4 + Body 12 (14) + padding 24 daria 59, fora do grid.
 - **Célula:** padding 12 · Body 14 Regular
 - **Link:** Body 14 Medium · content/link
 - **Número:** alinhado à direita

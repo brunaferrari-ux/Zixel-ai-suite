@@ -2,6 +2,16 @@
 
 Como as versões são numeradas: ver [GOVERNANCA.md](GOVERNANCA.md#5-versões). Enquanto o número começar com 0, tudo pode mudar.
 
+## 0.9 · POC (dezembro de 2026)
+
+**Entrou**
+- Tokens de altura da linha da tabela: `size-table-row` (44) e `size-table-row-two-lines` (60). A linha não cresce mais pelo conteúdo; o conteúdo fica centralizado. Classes `.table__cell-stack` e `.table__cell-description` para a célula de duas linhas.
+- `scripts/medir-grid.py`: abre a tela e lista as caixas cuja altura não fecha no grid de 4.
+- Proposta para a UX: alturas de linha do texto no grid de 4 (`docs/proposta-alturas-de-linha.md`). Não aplicada.
+
+**Mudou (regras)**
+- Grid de 4 vale para o tamanho final, não só para os tokens. Regra no `AGENTS.md` e na conferência do guia de telas.
+
 ## 0.8 · POC (dezembro de 2026)
 
 **Mudou (nomes de tokens)**
