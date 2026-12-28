@@ -2,6 +2,13 @@
 
 Como as versões são numeradas: ver [GOVERNANCA.md](GOVERNANCA.md#5-versões). Enquanto o número começar com 0, tudo pode mudar.
 
+## 0.10 · POC (dezembro de 2026)
+
+**Corrigiu (grid de 4)**
+- Side Menu recolhido: de 46 × 46 para 44 × 44 (`size-control`), no CSS e no Figma.
+- Figma: o contêiner do Input de texto e de busca tem altura fixa `size/control` (44); antes ficava com 41.
+- Figma: o Button tem altura fixa `size/control` (44); sem ícone, ficava com 41.
+
 ## 0.9 · POC (dezembro de 2026)
 
 **Entrou**

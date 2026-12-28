@@ -38,8 +38,8 @@ Com isso: campo com rótulo 16 + 4 + 44 = 64; Status Tag 4 + 16 + 4 = 24; linha 
 - Muda no DS inteiro: tokens, estilos de texto do Figma, CSS e todas as telas. Precisa revisar a densidade das tabelas e dos cards.
 - Depois disso, a maior parte das alturas fixas por token deixa de ser necessária.
 
-## Correções de componente que valem com ou sem esta proposta
+## Correções de componente (aplicadas na 0.10)
 
-- **Side Menu recolhido:** 46 × 46 no CSS e no Figma. Proposta: 44 (`size-control`).
-- **Input desabilitado (Figma):** o contêiner se ajusta ao conteúdo e fica com 41. Proposta: altura fixa `size/control` (44).
-- **Button sem ícone (Figma):** se ajusta ao texto e fica com 41. Proposta: altura fixa `size/control` (44).
+- **Side Menu recolhido:** era 46 × 46; agora 44 (`size-control`), no CSS e no Figma.
+- **Input de texto e de busca (Figma):** o contêiner se ajustava ao conteúdo e ficava com 41; agora tem altura fixa `size/control` (44).
+- **Button (Figma):** sem ícone ficava com 41; agora tem altura fixa `size/control` (44).

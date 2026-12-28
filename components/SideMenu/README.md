@@ -9,7 +9,7 @@ Navegação secundária da área. Recolhe pelo botão "Recolher menu", no rodap�
 
 ## Especificações
 
-- **Largura:** 288 · 46 recolhido
+- **Largura:** 288 · 44 recolhido (`size-control`)
 - **Padding:** 16
 - **Gap entre os blocos:** 16
 - **Título do grupo:** 24 · Body 12 Medium
@@ -17,7 +17,7 @@ Navegação secundária da área. Recolhe pelo botão "Recolher menu", no rodap�
 - **Item:** 41 · padding 12 16 · raio 12
 - **Divisória:** 1 · stroke/divider
 - **Recolher menu:** 44 · ícone 20
-- **Recolhido:** 46 × 46 · raio 24 · ícone 20
+- **Recolhido:** 44 × 44 (`size-control`, no grid de 4) · raio 24 · ícone 20
 
 ## Tokens
 
