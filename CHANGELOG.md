@@ -2,6 +2,14 @@
 
 Como as versões são numeradas: ver [GOVERNANCA.md](GOVERNANCA.md#5-versões). Enquanto o número começar com 0, tudo pode mudar.
 
+## 0.12 · POC (dezembro de 2026)
+
+**Corrigiu (biblioteca do Figma, grid de 4)**
+- Rótulo, texto de ajuda e contador do Input, rótulo do Dropdown e do Date Picker, e textos do Quantity Stepper, Stepper, Chart e Metric Block: os blocos tinham altura presa na altura de linha antiga (14, 22, 26) e agora acompanham o texto. Campo com rótulo fica com 64.
+- Breadcrumbs: a altura estava presa em 25; agora acompanha o conteúdo (28).
+- Login: a borda do card não conta mais no layout, e a arte e o formulário ficam com 528.
+- O código já estava certo nesses pontos; a mudança é só no Figma.
+
 ## 0.11 · POC (dezembro de 2026)
 
 **Mudou (tipografia no grid de 4)**
