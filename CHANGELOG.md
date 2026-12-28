@@ -2,6 +2,21 @@
 
 Como as versões são numeradas: ver [GOVERNANCA.md](GOVERNANCA.md#5-versões). Enquanto o número começar com 0, tudo pode mudar.
 
+## 0.8 · POC (dezembro de 2026)
+
+**Mudou (nomes de tokens)**
+- Todo token de cor começa pelo papel: fundo `surface-*`, texto e ícone `content-*`, traço `stroke-*`. Quatro nomes mudaram:
+  - `focus-ring` → `stroke-focus`
+  - `focus-gap` → `stroke-focus-gap`
+  - `ai-bubble-stroke` → `stroke-ai-bubble`
+  - `ai-bubble-background` → `surface-ai-bubble`
+- Os valores não mudaram. Os nomes antigos continuam no CSS como apelido dos novos até a 0.9.
+- No Figma, as variáveis foram renomeadas na biblioteca (`stroke/focus`, `stroke/focus-gap`, `surface/ai-bubble`, `stroke/ai-bubble`); as ligações continuam.
+
+**Entrou (conferência)**
+- Regra no guia de telas e no `AGENTS.md`: item selecionado ou em foco (como o KPI de filtro) usa `stroke-focus`, 2 px por dentro, nunca `content-default`.
+- `scripts/verificar.py` avisa quando um traço usa token de texto ou de fundo e quando aparece um nome antigo.
+
 ## 0.7 · POC (dezembro de 2026)
 
 **Mudou (documentação e instruções para IA)**

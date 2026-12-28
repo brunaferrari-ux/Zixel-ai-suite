@@ -22,13 +22,13 @@
 .theme{
  --content-default:#2b2b2b;--content-secondary:#666666;--content-inverse:#ffffff;--surface-inverse:#111111;--surface-base:#ffffff;--stroke-neutral:#e0e0e0;
  --content-feedback-success:#2f9461;--surface-feedback-success:#effdf6;--content-feedback-error:#e30202;--surface-feedback-error:#f3e9e9;--content-feedback-warning:#c8811a;--surface-feedback-warning:#fbf2cb;--content-feedback-info:#0a5faf;--surface-feedback-info:#e2effb;
- --ai-accent:#ed80ef;--ai-bubble-background:rgba(237,128,239,.3);--ai-bubble-stroke:rgba(237,128,239,.5);--effect-style-ai:0 0 8px rgba(237,128,239,.3);--effect-style-ai:0 0 8px rgba(237,128,239,.3);
+ --ai-accent:#ed80ef;--surface-ai-bubble:rgba(237,128,239,.3);--stroke-ai-bubble:rgba(237,128,239,.5);--effect-style-ai:0 0 8px rgba(237,128,239,.3);--effect-style-ai:0 0 8px rgba(237,128,239,.3);
  --radius-12:12px;--radius-16:16px;--radius-24:24px;--radius-full:999px;
  color:var(--content-default);font-family:"Neue Montreal",ui-sans-serif,system-ui,sans-serif;
 ;--stroke-strong:#666666}
 .theme[data-style][data-mode="dark"]{
  --content-default:#ffffff;--content-secondary:#cccccc;--content-inverse:#111111;--surface-inverse:#ffffff;--surface-base:#3d3d3d;--stroke-neutral:#525252;
- --content-feedback-success:#b8f1d2;--surface-feedback-success:#1e4d3a;--content-feedback-error:#f68888;--surface-feedback-error:#4d0000;--content-feedback-warning:#fde57e;--surface-feedback-warning:#78310b;--content-feedback-info:#5aa5eb;--surface-feedback-info:#00182e;--ai-bubble-background:rgba(237,128,239,.2);
+ --content-feedback-success:#b8f1d2;--surface-feedback-success:#1e4d3a;--content-feedback-error:#f68888;--surface-feedback-error:#4d0000;--content-feedback-warning:#fde57e;--surface-feedback-warning:#78310b;--content-feedback-info:#5aa5eb;--surface-feedback-info:#00182e;--surface-ai-bubble:rgba(237,128,239,.2);
 ;--stroke-strong:#cccccc}
 .theme{--brand-primary:#83C6F5;--chart-categorical-1:#83C6F5;--chart-categorical-2:#F3C479;--chart-categorical-3:#F2A1CA;--chart-categorical-4:#C4C36F;--chart-categorical-5:#BAB3FE;--chart-categorical-6:#FBA1A3;--chart-categorical-7:#9BCF8A;--chart-categorical-8:#DBA8EB;--chart-categorical-9:#6BCBF4;--chart-categorical-10:#F7A980;--brand-primary-900:#0464A9;--brand-primary-300:#A8D5F5;--brand-support-50:#E7F2F9;--brand-primary-strong:#0464A9;--brand-support-subtle:#E7F2F9;--background-page-dark:#121A33;--chart-sequential-1:#D9EFFF;--chart-sequential-2:#A8D8FB;--chart-sequential-3:#79C0F1;--chart-sequential-4:#58A7DC;--chart-sequential-5:#3E8EC2;--chart-sequential-6:#2E76A3;--chart-sequential-7:#1D5E85;}
 .theme[data-style][data-mode="dark"]{--brand-primary-strong:#A8D5F5;--brand-support-subtle:#1D2A35}
@@ -69,8 +69,8 @@
 .icon-button .icon{width:20px;height:20px}
 .button:active,.button.is-pressed{transform:scale(.97)}
 .button--glass:active,.button--glass.is-pressed{box-shadow:inset 0 0 0 2px #fff,var(--effect-style-shadow)}
-.button:focus-visible,.button.is-focus,.icon-trigger:focus-visible,.icon-trigger.is-focus,.menu-item.is-focus,.group-tabs__tab.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
-.button--primary:focus-visible,.button--primary.is-focus{outline-offset:0;box-shadow:inset 0 0 0 1px var(--focus-gap)}
+.button:focus-visible,.button.is-focus,.icon-trigger:focus-visible,.icon-trigger.is-focus,.menu-item.is-focus,.group-tabs__tab.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
+.button--primary:focus-visible,.button--primary.is-focus{outline-offset:0;box-shadow:inset 0 0 0 1px var(--stroke-focus-gap)}
 .button[disabled],.button.is-disabled,.icon-trigger.is-disabled{opacity:.4;pointer-events:none}
 .icon-trigger{width:44px;height:44px;border-radius:var(--radius-icon-trigger);display:inline-grid;place-items:center;border:0;cursor:pointer;color:var(--content-default);background:var(--surface-container);box-shadow:inset 0 0 0 1px var(--stroke-control),var(--effect-style-shadow);backdrop-filter:var(--effect-glass-blur);transition:background .2s,transform .1s}
 .icon-trigger:hover,.icon-trigger.is-hover{background:var(--surface-container-hover)}
@@ -101,18 +101,18 @@
 .ask-field__container{display:flex;align-items:center;gap:var(--space-field-container-ask-gap);padding:var(--space-field-container-ask-padding-y) var(--space-field-container-ask-padding-right) var(--space-field-container-ask-padding-y) var(--space-field-container-ask-padding-left);border-radius:var(--radius-field-container-ask);min-height:56px;width:440px;max-width:100%}
 .ask-field__container input{flex:1;min-width:0;border:0;background:none;font:400 14px "Neue Montreal",sans-serif;color:var(--content-default);outline:none}
 .ask-field__container input::placeholder{color:var(--content-secondary)}
-.ask-field__container.is-focus{box-shadow:inset 0 0 0 2px var(--focus-ring),var(--effect-style-shadow)}
+.ask-field__container.is-focus{box-shadow:inset 0 0 0 2px var(--stroke-focus),var(--effect-style-shadow)}
 .ask-field__container.is-disabled{opacity:.45}
 .ask-field__container .ask-field__secondary-button{width:40px;height:40px;border-radius:var(--radius-ask-field-secondary-button);display:grid;place-items:center;color:var(--content-secondary)}
 .ask-field__container .ask-field__send-button{width:40px;height:40px;border-radius:var(--radius-ask-field-send-button);display:grid;place-items:center;background:var(--surface-inverse);color:var(--content-inverse)}
 .date-chip{height:46px;display:inline-flex;align-items:center;gap:var(--space-date-chip-gap);padding:0 var(--space-date-chip-padding-right) 0 var(--space-date-chip-padding-left);border-radius:var(--radius-date-chip);font:400 14px "Neue Montreal",sans-serif;background:var(--surface-container);box-shadow:inset 0 0 0 1px var(--stroke-control),var(--effect-style-shadow);backdrop-filter:var(--effect-glass-blur)}
 .date-chip .icon{width:18px;height:18px}
 .date-chip.is-hover{background:var(--surface-container-hover)}
-.date-chip.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.date-chip.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .date-chip.is-disabled{opacity:.45}
 .chat-bubble__bubble{max-width:424px;padding:var(--space-chat-bubble-bubble-padding);border-radius:var(--radius-chat-bubble-bubble);font:400 14px/1.45 "Neue Montreal",sans-serif}
 .chat-bubble__bubble--user{background:var(--surface-base)}
-.chat-bubble__bubble--zalia{background:var(--ai-bubble-background);box-shadow:var(--effect-style-ai),inset 0 0 0 1px var(--ai-bubble-stroke);backdrop-filter:blur(24px)}
+.chat-bubble__bubble--zalia{background:var(--surface-ai-bubble);box-shadow:var(--effect-style-ai),inset 0 0 0 1px var(--stroke-ai-bubble);backdrop-filter:blur(24px)}
 .summary-table{padding:var(--space-summary-table-padding) var(--space-summary-table-padding);border-radius:var(--radius-summary-table);width:440px;max-width:100%;font:400 14px "Neue Montreal",sans-serif}
 .summary-table .summary-table__header{display:flex;justify-content:space-between;padding-bottom:var(--space-summary-table-header-padding-bottom)}
 .summary-table .summary-table__header b{font-weight:700}
@@ -185,13 +185,13 @@
 .tab{position:relative;height:44px;box-sizing:border-box;padding:0 var(--space-tab-padding-x);border:0;background:none;display:inline-flex;align-items:center;gap:var(--space-tab-gap);font:500 14px/17px "Neue Montreal",sans-serif;color:var(--content-secondary);cursor:pointer;white-space:nowrap}
 .tab:hover,.tab.is-hover,.tab.is-active{color:var(--content-default)}
 .tab.is-active{box-shadow:inset 0 -2px 0 var(--surface-inverse)}
-.tab.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px;border-radius:var(--radius-tab)}
+.tab.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px;border-radius:var(--radius-tab)}
 .tab.is-disabled{opacity:.4;cursor:default}
 .accordion{display:flex;flex-direction:column;width:320px;font-family:"Neue Montreal",sans-serif}
 .accordion+.accordion{box-shadow:inset 0 1px 0 var(--stroke-divider)}
 .accordion .accordion__header{width:100%;display:flex;align-items:center;gap:var(--space-accordion-header-gap);height:48px;padding:0 var(--space-accordion-header-padding-x);border:0;border-radius:var(--radius-accordion-header);background:none;cursor:pointer;color:var(--content-default);font:500 14px/17px "Neue Montreal",sans-serif;text-align:left}
 .accordion .accordion__header.is-hover,.accordion .accordion__header:hover{background:var(--surface-container-hover)}
-.accordion .accordion__header.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.accordion .accordion__header.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .accordion .accordion__title{flex:1;min-width:0}
 .accordion .accordion__summary{font:400 12px/14px "Neue Montreal",sans-serif;color:var(--content-secondary)}
 .accordion .accordion__chevron{width:20px;height:20px;color:var(--content-secondary)}
@@ -242,14 +242,14 @@
 .chart-tooltip .status-tag{align-self:flex-start}
 .prompt-suggestion{display:inline-flex;align-items:center;gap:var(--space-prompt-suggestion-gap);height:36px;padding:0 var(--space-prompt-suggestion-padding-x);border:0;border-radius:var(--radius-prompt-suggestion);background:var(--surface-container);box-shadow:inset 0 0 0 1px var(--stroke-control);font:400 14px/17px "Neue Montreal",sans-serif;color:var(--content-default);cursor:pointer;text-align:left;white-space:nowrap}
 .prompt-suggestion:hover,.prompt-suggestion.is-hover{background:var(--surface-container-hover)}
-.prompt-suggestion.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.prompt-suggestion.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .prompt-suggestion .icon{width:20px;height:20px;color:var(--content-secondary);flex:none}
 .theme[data-style="futuristic"][data-mode] .prompt-suggestion{background-image:var(--effect-glass-sheen);box-shadow:var(--effect-glass-highlight),var(--effect-style-shadow);backdrop-filter:var(--effect-glass-blur)}
 .prompt-suggestion--card{width:216px;height:auto;min-height:56px;padding:var(--space-prompt-suggestion-card-padding-y) var(--space-prompt-suggestion-card-padding-x);border-radius:var(--radius-prompt-suggestion-card);gap:var(--space-prompt-suggestion-card-gap);white-space:normal}
 .source-chip{display:inline-flex;align-items:center;gap:var(--space-source-chip-gap);height:28px;padding:0 var(--space-source-chip-padding-right) 0 var(--space-source-chip-padding-left);border:0;border-radius:var(--radius-source-chip);background:var(--surface-base);box-shadow:inset 0 0 0 1px var(--stroke-neutral);font:500 12px/14px "Neue Montreal",sans-serif;color:var(--content-default);cursor:pointer}
 .source-chip .icon{width:16px;height:16px;color:var(--content-secondary)}
 .source-chip:hover,.source-chip.is-hover{background:var(--surface-container-hover)}
-.source-chip.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.source-chip.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .source-chip.is-active{background:var(--surface-inverse);color:var(--content-inverse);box-shadow:none}
 .source-chip.is-active .icon{color:var(--content-inverse)}
 .theme[data-style="futuristic"][data-mode] .source-chip:not(.is-active){background:var(--surface-container);box-shadow:var(--effect-glass-highlight);backdrop-filter:var(--effect-glass-blur)}
@@ -304,8 +304,8 @@
 .chart__donut li{display:flex;gap:var(--space-chart-donut-li-gap);align-items:center}
 .chart__donut li i{width:10px;height:10px;border-radius:var(--radius-chart-donut-i)}
 @media (prefers-reduced-motion:reduce){.theme *{animation:none!important;transition:none!important}}
-.theme{--focus-ring:#111111;--focus-gap:#ffffff}
-.theme[data-style][data-mode="dark"]{--focus-ring:#ffffff;--focus-gap:#2b2b2b}
+.theme{--stroke-focus:#111111;--stroke-focus-gap:#ffffff}
+.theme[data-style][data-mode="dark"]{--stroke-focus:#ffffff;--stroke-focus-gap:#2b2b2b}
 .theme .field__label{display:block;font:500 12px/14px "Neue Montreal",sans-serif;color:var(--content-default);margin-bottom:var(--space-field-gap);padding-left:var(--space-field-label-padding-left)}
 .theme .field__helper-text{display:block;font:400 12px/14px "Neue Montreal",sans-serif;color:var(--content-secondary);margin-top:var(--space-field-gap);padding-left:var(--space-field-helper-text-padding-left)}
 .theme .field__helper-text.field__helper-text--error{color:var(--content-feedback-error)}
@@ -367,7 +367,7 @@
 .field__container .icon{width:20px;height:20px;color:var(--content-secondary)}
 .field__container .field__value{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .field__container:hover,.field__container.is-hover{background:var(--surface-container-hover)}
-.field__container:focus-within,.field__container.is-focus,.field.is-open .field__container{box-shadow:inset 0 0 0 2px var(--focus-ring),var(--effect-style-shadow)}
+.field__container:focus-within,.field__container.is-focus,.field.is-open .field__container{box-shadow:inset 0 0 0 2px var(--stroke-focus),var(--effect-style-shadow)}
 .field__container.is-error{box-shadow:inset 0 0 0 2px var(--content-feedback-error),var(--effect-style-shadow)}
 .field.is-disabled{opacity:.45;pointer-events:none}
 button.field__container{cursor:pointer}
@@ -410,7 +410,7 @@ button.field__container{cursor:pointer}
 .checkbox input:checked+.checkbox__box .icon,.checkbox.is-checked .checkbox__box .icon{opacity:1}
 .checkbox.is-mixed .checkbox__box::after{content:"";width:10px;height:2px;background:var(--content-inverse);border-radius:var(--radius-checkbox-box-after)}
 .checkbox:hover .checkbox__box,.checkbox.is-hover .checkbox__box{box-shadow:inset 0 0 0 1.5px var(--content-default)}
-.checkbox input:focus-visible+.checkbox__box,.checkbox.is-focus .checkbox__box,.radio input:focus-visible+.radio__circle,.radio.is-focus .radio__circle,.toggle input:focus-visible+.toggle__track,.toggle.is-focus .toggle__track{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.checkbox input:focus-visible+.checkbox__box,.checkbox.is-focus .checkbox__box,.radio input:focus-visible+.radio__circle,.radio.is-focus .radio__circle,.toggle input:focus-visible+.toggle__track,.toggle.is-focus .toggle__track{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .checkbox.is-disabled,.radio.is-disabled,.toggle.is-disabled{opacity:.4;pointer-events:none}
 .radio .radio__circle{width:20px;height:20px;border-radius:var(--radius-radio-circle);box-sizing:border-box;box-shadow:inset 0 0 0 1.5px var(--stroke-strong);background:var(--surface-base);display:grid;place-items:center;transition:box-shadow .15s}
 .radio .radio__circle::after{content:"";width:10px;height:10px;border-radius:var(--radius-radio-circle-after);background:var(--surface-inverse);transform:scale(0);transition:transform .15s}
@@ -428,7 +428,7 @@ button.field__container{cursor:pointer}
 .segmented-control button{height:36px;padding:0 var(--space-segmented-control-segment-padding-x);border:0;border-radius:var(--radius-segmented-control-segment);background:none;font:500 14px "Neue Montreal",sans-serif;color:var(--content-secondary);cursor:pointer;display:inline-flex;align-items:center;gap:var(--space-segmented-control-segment-gap);white-space:nowrap;transition:background .2s,color .2s}
 .segmented-control button:hover,.segmented-control button.is-hover{color:var(--content-default);background:var(--surface-container-hover)}
 .segmented-control button[aria-checked="true"]{background:var(--surface-inverse);color:var(--content-inverse)}
-.segmented-control button:focus-visible{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.segmented-control button:focus-visible{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .segmented-control.is-disabled{opacity:.45;pointer-events:none}
 .segmented-control--small button{height:30px;padding:0 var(--space-segmented-control-segment-small-padding-x);font-size:12px;line-height:14px}
 .quantity-stepper{display:inline-flex;align-items:center;gap:var(--space-quantity-stepper-gap);padding:var(--space-quantity-stepper-padding);border-radius:var(--radius-quantity-stepper);background:var(--surface-container);box-shadow:inset 0 0 0 1px var(--stroke-control),var(--effect-style-shadow);backdrop-filter:var(--effect-glass-blur)}
@@ -436,7 +436,7 @@ button.field__container{cursor:pointer}
 .quantity-stepper button:hover{background:var(--surface-container-hover)}
 .quantity-stepper button:disabled{opacity:.35;cursor:default}
 .quantity-stepper input{width:48px;border:0;background:none;text-align:center;font:500 16px "Neue Montreal",sans-serif;color:var(--content-default);outline:none}
-.quantity-stepper.is-focus{box-shadow:inset 0 0 0 2px var(--focus-ring),var(--effect-style-shadow)}
+.quantity-stepper.is-focus{box-shadow:inset 0 0 0 2px var(--stroke-focus),var(--effect-style-shadow)}
 .quantity-stepper.is-disabled{opacity:.45;pointer-events:none}
 .breadcrumbs{display:flex;align-items:center;gap:var(--space-breadcrumbs-gap);font:400 14px "Neue Montreal",sans-serif;flex-wrap:wrap}
 .breadcrumbs a{color:var(--content-secondary);text-decoration:none;padding:var(--space-breadcrumbs-link-padding-y) var(--space-breadcrumbs-link-padding-x);border-radius:var(--radius-breadcrumbs-link)}
@@ -498,12 +498,12 @@ button.field__container{cursor:pointer}
 .pv.theme{color:var(--content-default)}
 .plain-bg[data-style][data-mode="dark"]{background:#111111!important}
 .theme[data-style="futuristic"][data-mode] .field__container:focus-within,.theme[data-style="futuristic"][data-mode] .field__container.is-focus,.theme[data-style="futuristic"][data-mode] .field.is-open .field__container,
-.theme[data-style="futuristic"][data-mode] .quantity-stepper.is-focus,.theme[data-style="futuristic"][data-mode] .quantity-stepper:focus-within{box-shadow:inset 0 0 0 2px var(--focus-ring),var(--effect-style-shadow)!important}
+.theme[data-style="futuristic"][data-mode] .quantity-stepper.is-focus,.theme[data-style="futuristic"][data-mode] .quantity-stepper:focus-within{box-shadow:inset 0 0 0 2px var(--stroke-focus),var(--effect-style-shadow)!important}
 .theme[data-style="futuristic"][data-mode] .field__container.is-error{box-shadow:inset 0 0 0 2px var(--content-feedback-error),var(--effect-style-shadow)!important}
 .theme[data-style="futuristic"][data-mode] .button--glass:focus-visible,.theme[data-style="futuristic"][data-mode] .button--glass.is-focus,.theme[data-style="futuristic"][data-mode] .icon-trigger:focus-visible,.theme[data-style="futuristic"][data-mode] .icon-trigger.is-focus,
-.theme[data-style="futuristic"][data-mode] .filter-chips:focus-visible,.theme[data-style="futuristic"][data-mode] .filter-chips.is-focus,.theme[data-style="futuristic"][data-mode] .date-chip.is-focus,.theme[data-style="futuristic"][data-mode] .date-chip:focus-visible,.theme[data-style="futuristic"][data-mode] .segmented-control.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
-.filter-chips.is-focus,.filter-chips:focus-visible,.segmented-control.is-focus,.group-tabs__tab.is-focus,.top-navigation button.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
-.icon-dropdown.is-focus .icon-trigger{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.theme[data-style="futuristic"][data-mode] .filter-chips:focus-visible,.theme[data-style="futuristic"][data-mode] .filter-chips.is-focus,.theme[data-style="futuristic"][data-mode] .date-chip.is-focus,.theme[data-style="futuristic"][data-mode] .date-chip:focus-visible,.theme[data-style="futuristic"][data-mode] .segmented-control.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
+.filter-chips.is-focus,.filter-chips:focus-visible,.segmented-control.is-focus,.group-tabs__tab.is-focus,.top-navigation button.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
+.icon-dropdown.is-focus .icon-trigger{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .option-list__option[aria-selected="true"]{background:var(--surface-selected);color:var(--content-default);font-weight:500}
 .option-list__option .option-list__check{display:none}
 .theme[data-style][data-mode="dark"] .dialog,.theme[data-style][data-mode="dark"] .drawer__panel{background:var(--surface-base)}

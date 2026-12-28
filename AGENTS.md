@@ -31,6 +31,7 @@ O **Vyzio** (`exemplos/vyzio/`) é só **referência** de telas montadas. O que 
    3. só se nenhum servir, o primitivo (`--dimension-*`, `--radius-*`), avisando o que faltou.
    Priorize sempre o semântico, mesmo quando o número do primitivo bate.
    Use o token do **caso certo**: tabela de lista (barra de filtros + tabela + paginação) usa `space-table-card-padding` (24) e `space-toolbar-content-gap` (16) entre as partes; `space-table-card-gap` (8) é só entre título e tabela, e o padding de Report (20) é só da variante Report. Modal sem rodapé usa embaixo o mesmo padding das laterais (24).
+   **Cor pela família do papel:** fundo `surface-*`, texto e ícone `content-*`, traço e borda `stroke-*`. Foco e seleção usam `stroke-focus` (2 px por dentro), nunca `content-default`. Os nomes antigos `focus-ring`, `focus-gap`, `ai-bubble-stroke` e `ai-bubble-background` mudaram para `stroke-focus`, `stroke-focus-gap`, `stroke-ai-bubble` e `surface-ai-bubble`.
    **Confira por número, não só pela imagem:** quando a tela existe no código e no Figma, meça padding e gap de cada contêiner nos dois e confirme o mesmo token (ver a conferência em `docs/guia-de-telas.md`, seção 10).
 3. **Grid de 4** no que se vê. Controles com 44 de altura.
 4. **Tema no contêiner da tela, nunca no componente:** `class="theme"` com `data-style` (futuristic, modern ou clean), `data-mode` (light ou dark) e `data-product`. Um estilo só por tela; nunca misture Glass e Default.

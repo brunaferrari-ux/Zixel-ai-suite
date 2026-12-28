@@ -317,3 +317,4 @@ Até 5 áreas
 - [ ] Nenhum token de outra variante usado fora dela (por exemplo, o padding da tabela Report numa tabela de lista).
 - [ ] Ícone trocado dentro de um botão usa a mesma cor do texto do botão.
 - [ ] Sem contêiner sobrando: frame com um filho só, sem padding, fundo, borda ou função.
+- [ ] Token de cor da família certa: fundo com `surface-*`, texto e ícone com `content-*`, traço e borda com `stroke-*`. Nunca um traço com token de texto. Item selecionado ou em foco (KPI de filtro, card escolhido, campo) usa o traço de foco `stroke-focus`, 2 px por dentro.

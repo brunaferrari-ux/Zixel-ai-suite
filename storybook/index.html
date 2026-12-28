@@ -3486,13 +3486,13 @@ body.has-subnav .sb-main { margin-left: calc(var(--sb-rail) + 248px); }
 .theme{
  --content-default:#2b2b2b;--content-secondary:#666666;--content-inverse:#ffffff;--surface-inverse:#111111;--surface-base:#ffffff;--stroke-neutral:#e0e0e0;
  --content-feedback-success:#2f9461;--surface-feedback-success:#effdf6;--content-feedback-error:#e30202;--surface-feedback-error:#f3e9e9;--content-feedback-warning:#c8811a;--surface-feedback-warning:#fbf2cb;--content-feedback-info:#0a5faf;--surface-feedback-info:#e2effb;
- --ai-accent:#ed80ef;--ai-bubble-background:rgba(237,128,239,.3);--ai-bubble-stroke:rgba(237,128,239,.5);--effect-style-ai:0 0 8px rgba(237,128,239,.3);--effect-style-ai:0 0 8px rgba(237,128,239,.3);
+ --ai-accent:#ed80ef;--surface-ai-bubble:rgba(237,128,239,.3);--stroke-ai-bubble:rgba(237,128,239,.5);--effect-style-ai:0 0 8px rgba(237,128,239,.3);--effect-style-ai:0 0 8px rgba(237,128,239,.3);
  --radius-12:12px;--radius-16:16px;--radius-24:24px;--radius-full:999px;
  color:var(--content-default);font-family:"Neue Montreal",ui-sans-serif,system-ui,sans-serif;
 ;--stroke-strong:#666666}
 .theme[data-style][data-mode="dark"]{
  --content-default:#ffffff;--content-secondary:#cccccc;--content-inverse:#111111;--surface-inverse:#ffffff;--surface-base:#3d3d3d;--stroke-neutral:#525252;
- --content-feedback-success:#b8f1d2;--surface-feedback-success:#1e4d3a;--content-feedback-error:#f68888;--surface-feedback-error:#4d0000;--content-feedback-warning:#fde57e;--surface-feedback-warning:#78310b;--content-feedback-info:#5aa5eb;--surface-feedback-info:#00182e;--ai-bubble-background:rgba(237,128,239,.2);
+ --content-feedback-success:#b8f1d2;--surface-feedback-success:#1e4d3a;--content-feedback-error:#f68888;--surface-feedback-error:#4d0000;--content-feedback-warning:#fde57e;--surface-feedback-warning:#78310b;--content-feedback-info:#5aa5eb;--surface-feedback-info:#00182e;--surface-ai-bubble:rgba(237,128,239,.2);
 ;--stroke-strong:#cccccc}
 .theme{--brand-primary:#83C6F5;--chart-categorical-1:#83C6F5;--chart-categorical-2:#F3C479;--chart-categorical-3:#F2A1CA;--chart-categorical-4:#C4C36F;--chart-categorical-5:#BAB3FE;--chart-categorical-6:#FBA1A3;--chart-categorical-7:#9BCF8A;--chart-categorical-8:#DBA8EB;--chart-categorical-9:#6BCBF4;--chart-categorical-10:#F7A980;--brand-primary-900:#0464A9;--brand-primary-300:#A8D5F5;--brand-support-50:#E7F2F9;--brand-primary-strong:#0464A9;--brand-support-subtle:#E7F2F9;--background-page-dark:#121A33;--chart-sequential-1:#D9EFFF;--chart-sequential-2:#A8D8FB;--chart-sequential-3:#79C0F1;--chart-sequential-4:#58A7DC;--chart-sequential-5:#3E8EC2;--chart-sequential-6:#2E76A3;--chart-sequential-7:#1D5E85;}
 .theme[data-style][data-mode="dark"]{--brand-primary-strong:#A8D5F5;--brand-support-subtle:#1D2A35}
@@ -3534,8 +3534,8 @@ body.has-subnav .sb-main { margin-left: calc(var(--sb-rail) + 248px); }
 .icon-button .icon{width:20px;height:20px}
 .button:active,.button.is-pressed{transform:scale(.97)}
 .button--glass:active,.button--glass.is-pressed{box-shadow:inset 0 0 0 2px #fff,var(--effect-style-shadow)}
-.button:focus-visible,.button.is-focus,.icon-trigger:focus-visible,.icon-trigger.is-focus,.menu-item.is-focus,.group-tabs__tab.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
-.button--primary:focus-visible,.button--primary.is-focus{outline-offset:0;box-shadow:inset 0 0 0 1px var(--focus-gap)}
+.button:focus-visible,.button.is-focus,.icon-trigger:focus-visible,.icon-trigger.is-focus,.menu-item.is-focus,.group-tabs__tab.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
+.button--primary:focus-visible,.button--primary.is-focus{outline-offset:0;box-shadow:inset 0 0 0 1px var(--stroke-focus-gap)}
 .button[disabled],.button.is-disabled,.icon-trigger.is-disabled{opacity:.4;pointer-events:none}
 .icon-trigger{width:44px;height:44px;border-radius:var(--radius-icon-trigger);display:inline-grid;place-items:center;border:0;cursor:pointer;color:var(--content-default);background:var(--surface-container);box-shadow:inset 0 0 0 1px var(--stroke-control),var(--effect-style-shadow);backdrop-filter:var(--effect-glass-blur);transition:background .2s,transform .1s}
 .icon-trigger:hover,.icon-trigger.is-hover{background:var(--surface-container-hover)}
@@ -3566,18 +3566,18 @@ body.has-subnav .sb-main { margin-left: calc(var(--sb-rail) + 248px); }
 .ask-field__container{display:flex;align-items:center;gap:var(--space-field-container-ask-gap);padding:var(--space-field-container-ask-padding-y) var(--space-field-container-ask-padding-right) var(--space-field-container-ask-padding-y) var(--space-field-container-ask-padding-left);border-radius:var(--radius-field-container-ask);min-height:56px;width:440px;max-width:100%}
 .ask-field__container input{flex:1;min-width:0;border:0;background:none;font:400 14px "Neue Montreal",sans-serif;color:var(--content-default);outline:none}
 .ask-field__container input::placeholder{color:var(--content-secondary)}
-.ask-field__container.is-focus{box-shadow:inset 0 0 0 2px var(--focus-ring),var(--effect-style-shadow)}
+.ask-field__container.is-focus{box-shadow:inset 0 0 0 2px var(--stroke-focus),var(--effect-style-shadow)}
 .ask-field__container.is-disabled{opacity:.45}
 .ask-field__container .ask-field__secondary-button{width:40px;height:40px;border-radius:var(--radius-ask-field-secondary-button);display:grid;place-items:center;color:var(--content-secondary)}
 .ask-field__container .ask-field__send-button{width:40px;height:40px;border-radius:var(--radius-ask-field-send-button);display:grid;place-items:center;background:var(--surface-inverse);color:var(--content-inverse)}
 .date-chip{height:46px;display:inline-flex;align-items:center;gap:var(--space-date-chip-gap);padding:0 var(--space-date-chip-padding-right) 0 var(--space-date-chip-padding-left);border-radius:var(--radius-date-chip);font:400 14px "Neue Montreal",sans-serif;background:var(--surface-container);box-shadow:inset 0 0 0 1px var(--stroke-control),var(--effect-style-shadow);backdrop-filter:var(--effect-glass-blur)}
 .date-chip .icon{width:18px;height:18px}
 .date-chip.is-hover{background:var(--surface-container-hover)}
-.date-chip.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.date-chip.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .date-chip.is-disabled{opacity:.45}
 .chat-bubble__bubble{max-width:424px;padding:var(--space-chat-bubble-bubble-padding);border-radius:var(--radius-chat-bubble-bubble);font:400 14px/1.45 "Neue Montreal",sans-serif}
 .chat-bubble__bubble--user{background:var(--surface-base)}
-.chat-bubble__bubble--zalia{background:var(--ai-bubble-background);box-shadow:var(--effect-style-ai),inset 0 0 0 1px var(--ai-bubble-stroke);backdrop-filter:blur(24px)}
+.chat-bubble__bubble--zalia{background:var(--surface-ai-bubble);box-shadow:var(--effect-style-ai),inset 0 0 0 1px var(--stroke-ai-bubble);backdrop-filter:blur(24px)}
 .summary-table{padding:var(--space-summary-table-padding) var(--space-summary-table-padding);border-radius:var(--radius-summary-table);width:440px;max-width:100%;font:400 14px "Neue Montreal",sans-serif}
 .summary-table .summary-table__header{display:flex;justify-content:space-between;padding-bottom:var(--space-summary-table-header-padding-bottom)}
 .summary-table .summary-table__header b{font-weight:700}
@@ -3650,13 +3650,13 @@ body.has-subnav .sb-main { margin-left: calc(var(--sb-rail) + 248px); }
 .tab{position:relative;height:44px;box-sizing:border-box;padding:0 var(--space-tab-padding-x);border:0;background:none;display:inline-flex;align-items:center;gap:var(--space-tab-gap);font:500 14px/17px "Neue Montreal",sans-serif;color:var(--content-secondary);cursor:pointer;white-space:nowrap}
 .tab:hover,.tab.is-hover,.tab.is-active{color:var(--content-default)}
 .tab.is-active{box-shadow:inset 0 -2px 0 var(--surface-inverse)}
-.tab.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px;border-radius:var(--radius-tab)}
+.tab.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px;border-radius:var(--radius-tab)}
 .tab.is-disabled{opacity:.4;cursor:default}
 .accordion{display:flex;flex-direction:column;width:320px;font-family:"Neue Montreal",sans-serif}
 .accordion+.accordion{box-shadow:inset 0 1px 0 var(--stroke-divider)}
 .accordion .accordion__header{width:100%;display:flex;align-items:center;gap:var(--space-accordion-header-gap);height:48px;padding:0 var(--space-accordion-header-padding-x);border:0;border-radius:var(--radius-accordion-header);background:none;cursor:pointer;color:var(--content-default);font:500 14px/17px "Neue Montreal",sans-serif;text-align:left}
 .accordion .accordion__header.is-hover,.accordion .accordion__header:hover{background:var(--surface-container-hover)}
-.accordion .accordion__header.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.accordion .accordion__header.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .accordion .accordion__title{flex:1;min-width:0}
 .accordion .accordion__summary{font:400 12px/14px "Neue Montreal",sans-serif;color:var(--content-secondary)}
 .accordion .accordion__chevron{width:20px;height:20px;color:var(--content-secondary)}
@@ -3707,14 +3707,14 @@ body.has-subnav .sb-main { margin-left: calc(var(--sb-rail) + 248px); }
 .chart-tooltip .status-tag{align-self:flex-start}
 .prompt-suggestion{display:inline-flex;align-items:center;gap:var(--space-prompt-suggestion-gap);height:36px;padding:0 var(--space-prompt-suggestion-padding-x);border:0;border-radius:var(--radius-prompt-suggestion);background:var(--surface-container);box-shadow:inset 0 0 0 1px var(--stroke-control);font:400 14px/17px "Neue Montreal",sans-serif;color:var(--content-default);cursor:pointer;text-align:left;white-space:nowrap}
 .prompt-suggestion:hover,.prompt-suggestion.is-hover{background:var(--surface-container-hover)}
-.prompt-suggestion.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.prompt-suggestion.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .prompt-suggestion .icon{width:20px;height:20px;color:var(--content-secondary);flex:none}
 .theme[data-style="futuristic"][data-mode] .prompt-suggestion{background-image:var(--effect-glass-sheen);box-shadow:var(--effect-glass-highlight),var(--effect-style-shadow);backdrop-filter:var(--effect-glass-blur)}
 .prompt-suggestion--card{width:216px;height:auto;min-height:56px;padding:var(--space-prompt-suggestion-card-padding-y) var(--space-prompt-suggestion-card-padding-x);border-radius:var(--radius-prompt-suggestion-card);gap:var(--space-prompt-suggestion-card-gap);white-space:normal}
 .source-chip{display:inline-flex;align-items:center;gap:var(--space-source-chip-gap);height:28px;padding:0 var(--space-source-chip-padding-right) 0 var(--space-source-chip-padding-left);border:0;border-radius:var(--radius-source-chip);background:var(--surface-base);box-shadow:inset 0 0 0 1px var(--stroke-neutral);font:500 12px/14px "Neue Montreal",sans-serif;color:var(--content-default);cursor:pointer}
 .source-chip .icon{width:16px;height:16px;color:var(--content-secondary)}
 .source-chip:hover,.source-chip.is-hover{background:var(--surface-container-hover)}
-.source-chip.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.source-chip.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .source-chip.is-active{background:var(--surface-inverse);color:var(--content-inverse);box-shadow:none}
 .source-chip.is-active .icon{color:var(--content-inverse)}
 .theme[data-style="futuristic"][data-mode] .source-chip:not(.is-active){background:var(--surface-container);box-shadow:var(--effect-glass-highlight);backdrop-filter:var(--effect-glass-blur)}
@@ -3769,8 +3769,8 @@ body.has-subnav .sb-main { margin-left: calc(var(--sb-rail) + 248px); }
 .chart__donut li{display:flex;gap:var(--space-chart-donut-li-gap);align-items:center}
 .chart__donut li i{width:10px;height:10px;border-radius:var(--radius-chart-donut-i)}
 @media (prefers-reduced-motion:reduce){.theme *{animation:none!important;transition:none!important}}
-.theme{--focus-ring:#111111;--focus-gap:#ffffff}
-.theme[data-style][data-mode="dark"]{--focus-ring:#ffffff;--focus-gap:#2b2b2b}
+.theme{--stroke-focus:#111111;--stroke-focus-gap:#ffffff}
+.theme[data-style][data-mode="dark"]{--stroke-focus:#ffffff;--stroke-focus-gap:#2b2b2b}
 .theme .field__label{display:block;font:500 12px/14px "Neue Montreal",sans-serif;color:var(--content-default);margin-bottom:var(--space-field-gap);padding-left:var(--space-field-label-padding-left)}
 .theme .field__helper-text{display:block;font:400 12px/14px "Neue Montreal",sans-serif;color:var(--content-secondary);margin-top:var(--space-field-gap);padding-left:var(--space-field-helper-text-padding-left)}
 .theme .field__helper-text.field__helper-text--error{color:var(--content-feedback-error)}
@@ -3832,7 +3832,7 @@ body.has-subnav .sb-main { margin-left: calc(var(--sb-rail) + 248px); }
 .field__container .icon{width:20px;height:20px;color:var(--content-secondary)}
 .field__container .field__value{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .field__container:hover,.field__container.is-hover{background:var(--surface-container-hover)}
-.field__container:focus-within,.field__container.is-focus,.field.is-open .field__container{box-shadow:inset 0 0 0 2px var(--focus-ring),var(--effect-style-shadow)}
+.field__container:focus-within,.field__container.is-focus,.field.is-open .field__container{box-shadow:inset 0 0 0 2px var(--stroke-focus),var(--effect-style-shadow)}
 .field__container.is-error{box-shadow:inset 0 0 0 2px var(--content-feedback-error),var(--effect-style-shadow)}
 .field.is-disabled{opacity:.45;pointer-events:none}
 button.field__container{cursor:pointer}
@@ -3875,7 +3875,7 @@ button.field__container{cursor:pointer}
 .checkbox input:checked+.checkbox__box .icon,.checkbox.is-checked .checkbox__box .icon{opacity:1}
 .checkbox.is-mixed .checkbox__box::after{content:"";width:10px;height:2px;background:var(--content-inverse);border-radius:var(--radius-checkbox-box-after)}
 .checkbox:hover .checkbox__box,.checkbox.is-hover .checkbox__box{box-shadow:inset 0 0 0 1.5px var(--content-default)}
-.checkbox input:focus-visible+.checkbox__box,.checkbox.is-focus .checkbox__box,.radio input:focus-visible+.radio__circle,.radio.is-focus .radio__circle,.toggle input:focus-visible+.toggle__track,.toggle.is-focus .toggle__track{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.checkbox input:focus-visible+.checkbox__box,.checkbox.is-focus .checkbox__box,.radio input:focus-visible+.radio__circle,.radio.is-focus .radio__circle,.toggle input:focus-visible+.toggle__track,.toggle.is-focus .toggle__track{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .checkbox.is-disabled,.radio.is-disabled,.toggle.is-disabled{opacity:.4;pointer-events:none}
 .radio .radio__circle{width:20px;height:20px;border-radius:var(--radius-radio-circle);box-sizing:border-box;box-shadow:inset 0 0 0 1.5px var(--stroke-strong);background:var(--surface-base);display:grid;place-items:center;transition:box-shadow .15s}
 .radio .radio__circle::after{content:"";width:10px;height:10px;border-radius:var(--radius-radio-circle-after);background:var(--surface-inverse);transform:scale(0);transition:transform .15s}
@@ -3893,7 +3893,7 @@ button.field__container{cursor:pointer}
 .segmented-control button{height:36px;padding:0 var(--space-segmented-control-segment-padding-x);border:0;border-radius:var(--radius-segmented-control-segment);background:none;font:500 14px "Neue Montreal",sans-serif;color:var(--content-secondary);cursor:pointer;display:inline-flex;align-items:center;gap:var(--space-segmented-control-segment-gap);white-space:nowrap;transition:background .2s,color .2s}
 .segmented-control button:hover,.segmented-control button.is-hover{color:var(--content-default);background:var(--surface-container-hover)}
 .segmented-control button[aria-checked="true"]{background:var(--surface-inverse);color:var(--content-inverse)}
-.segmented-control button:focus-visible{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.segmented-control button:focus-visible{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .segmented-control.is-disabled{opacity:.45;pointer-events:none}
 .segmented-control--small button{height:30px;padding:0 var(--space-segmented-control-segment-small-padding-x);font-size:12px;line-height:14px}
 .quantity-stepper{display:inline-flex;align-items:center;gap:var(--space-quantity-stepper-gap);padding:var(--space-quantity-stepper-padding);border-radius:var(--radius-quantity-stepper);background:var(--surface-container);box-shadow:inset 0 0 0 1px var(--stroke-control),var(--effect-style-shadow);backdrop-filter:var(--effect-glass-blur)}
@@ -3901,7 +3901,7 @@ button.field__container{cursor:pointer}
 .quantity-stepper button:hover{background:var(--surface-container-hover)}
 .quantity-stepper button:disabled{opacity:.35;cursor:default}
 .quantity-stepper input{width:48px;border:0;background:none;text-align:center;font:500 16px "Neue Montreal",sans-serif;color:var(--content-default);outline:none}
-.quantity-stepper.is-focus{box-shadow:inset 0 0 0 2px var(--focus-ring),var(--effect-style-shadow)}
+.quantity-stepper.is-focus{box-shadow:inset 0 0 0 2px var(--stroke-focus),var(--effect-style-shadow)}
 .quantity-stepper.is-disabled{opacity:.45;pointer-events:none}
 .breadcrumbs{display:flex;align-items:center;gap:var(--space-breadcrumbs-gap);font:400 14px "Neue Montreal",sans-serif;flex-wrap:wrap}
 .breadcrumbs a{color:var(--content-secondary);text-decoration:none;padding:var(--space-breadcrumbs-link-padding-y) var(--space-breadcrumbs-link-padding-x);border-radius:var(--radius-breadcrumbs-link)}
@@ -3974,12 +3974,12 @@ button.field__container{cursor:pointer}
 .plain-bg[data-style][data-mode="dark"]{background:#111111!important}
 .plain-bg>canvas.background__sky{display:none}
 .theme[data-style="futuristic"][data-mode] .field__container:focus-within,.theme[data-style="futuristic"][data-mode] .field__container.is-focus,.theme[data-style="futuristic"][data-mode] .field.is-open .field__container,
-.theme[data-style="futuristic"][data-mode] .quantity-stepper.is-focus,.theme[data-style="futuristic"][data-mode] .quantity-stepper:focus-within{box-shadow:inset 0 0 0 2px var(--focus-ring),var(--effect-style-shadow)!important}
+.theme[data-style="futuristic"][data-mode] .quantity-stepper.is-focus,.theme[data-style="futuristic"][data-mode] .quantity-stepper:focus-within{box-shadow:inset 0 0 0 2px var(--stroke-focus),var(--effect-style-shadow)!important}
 .theme[data-style="futuristic"][data-mode] .field__container.is-error{box-shadow:inset 0 0 0 2px var(--content-feedback-error),var(--effect-style-shadow)!important}
 .theme[data-style="futuristic"][data-mode] .button--glass:focus-visible,.theme[data-style="futuristic"][data-mode] .button--glass.is-focus,.theme[data-style="futuristic"][data-mode] .icon-trigger:focus-visible,.theme[data-style="futuristic"][data-mode] .icon-trigger.is-focus,
-.theme[data-style="futuristic"][data-mode] .filter-chips:focus-visible,.theme[data-style="futuristic"][data-mode] .filter-chips.is-focus,.theme[data-style="futuristic"][data-mode] .date-chip.is-focus,.theme[data-style="futuristic"][data-mode] .date-chip:focus-visible,.theme[data-style="futuristic"][data-mode] .segmented-control.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
-.filter-chips.is-focus,.filter-chips:focus-visible,.segmented-control.is-focus,.group-tabs__tab.is-focus,.top-navigation button.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
-.icon-dropdown.is-focus .icon-trigger{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.theme[data-style="futuristic"][data-mode] .filter-chips:focus-visible,.theme[data-style="futuristic"][data-mode] .filter-chips.is-focus,.theme[data-style="futuristic"][data-mode] .date-chip.is-focus,.theme[data-style="futuristic"][data-mode] .date-chip:focus-visible,.theme[data-style="futuristic"][data-mode] .segmented-control.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
+.filter-chips.is-focus,.filter-chips:focus-visible,.segmented-control.is-focus,.group-tabs__tab.is-focus,.top-navigation button.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
+.icon-dropdown.is-focus .icon-trigger{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .option-list__option[aria-selected="true"]{background:var(--surface-selected);color:var(--content-default);font-weight:500}
 .option-list__option .option-list__check{display:none}
 .theme[data-style][data-mode="dark"] .dialog,.theme[data-style][data-mode="dark"] .drawer__panel{background:var(--surface-base)}
@@ -4589,7 +4589,7 @@ button.field__container{cursor:pointer}
 <div class="sb-table"><table class="zx-table zx-table--horizontal sb-table--text"><thead><tr><th class="zx-cell--text">Estilo de efeito</th><th class="zx-cell--text">Onde usar</th></tr></thead><tbody>
 <tr><td class="zx-cell--text"><code class="sb-code">Effect/Glass</code></td><td class="zx-cell--text">Variante Glass de todos os componentes: preenchimento surface/glass (branco 20% no claro, 10% no escuro), traço de 1 px por dentro em stroke/glass, efeito Glass (no Figma: frost 4, luz 80% a -45°, refração 80%, profundidade 20, dispersão 50%; no código: desfoque de 6 px e borda que reflete a luz) e sombra 0 8 32 na cor effect/glass-shadow (#E0E0E0 50% no claro, azul-noite 45% no escuro). É o vidro universal: o mesmo em cartões, campos, botões, menus, listas e modais; só os estados mudam.</td></tr>
 <tr><td class="zx-cell--text"><code class="sb-code">Effect/Shadow</code></td><td class="zx-cell--text">Variante Default de cartões, menus, listas de opções, tooltip e modal: sombra 0 8 32 na cor effect/shadow (#E0E0E0 50% no claro, preto 30% no escuro). Controles (campos, dropdown, contador) não têm sombra.</td></tr>
-<tr><td class="zx-cell--text"><code class="sb-code">Effect/Ai</code></td><td class="zx-cell--text">Balão da Zal.ia, igual em todos os estilos: fundo ai/bubble/background (rosa 30% no claro, 20% no escuro), borda ai/bubble/stroke (rosa 50%), brilho de 8 px em ai/glow (rosa 30%) e desfoque 24.</td></tr></tbody></table></div>
+<tr><td class="zx-cell--text"><code class="sb-code">Effect/Ai</code></td><td class="zx-cell--text">Balão da Zal.ia, igual em todos os estilos: fundo surface/ai-bubble (rosa 30% no claro, 20% no escuro), borda stroke/ai-bubble (rosa 50%), brilho de 8 px em ai/glow (rosa 30%) e desfoque 24.</td></tr></tbody></table></div>
 <div class="sb-effects" id="effects"></div></section>
 <section class="sb-block"><div class="sb-sechead" data-rv><p class="sb-over">Dados</p><h2 class="sb-h2" id="graficos">Gráficos</h2></div>
 <p>Os gráficos se dividem em dois grupos, e cada grupo tem a sua cor.</p>
@@ -4654,13 +4654,13 @@ button.field__container{cursor:pointer}
 .theme{
  --content-default:#2b2b2b;--content-secondary:#666666;--content-inverse:#ffffff;--surface-inverse:#111111;--surface-base:#ffffff;--stroke-neutral:#e0e0e0;
  --content-feedback-success:#2f9461;--surface-feedback-success:#effdf6;--content-feedback-error:#e30202;--surface-feedback-error:#f3e9e9;--content-feedback-warning:#c8811a;--surface-feedback-warning:#fbf2cb;--content-feedback-info:#0a5faf;--surface-feedback-info:#e2effb;
- --ai-accent:#ed80ef;--ai-bubble-background:rgba(237,128,239,.3);--ai-bubble-stroke:rgba(237,128,239,.5);--effect-style-ai:0 0 8px rgba(237,128,239,.3);--effect-style-ai:0 0 8px rgba(237,128,239,.3);
+ --ai-accent:#ed80ef;--surface-ai-bubble:rgba(237,128,239,.3);--stroke-ai-bubble:rgba(237,128,239,.5);--effect-style-ai:0 0 8px rgba(237,128,239,.3);--effect-style-ai:0 0 8px rgba(237,128,239,.3);
  --radius-12:12px;--radius-16:16px;--radius-24:24px;--radius-full:999px;
  color:var(--content-default);font-family:"Neue Montreal",ui-sans-serif,system-ui,sans-serif;
 ;--stroke-strong:#666666}
 .theme[data-style][data-mode="dark"]{
  --content-default:#ffffff;--content-secondary:#cccccc;--content-inverse:#111111;--surface-inverse:#ffffff;--surface-base:#3d3d3d;--stroke-neutral:#525252;
- --content-feedback-success:#b8f1d2;--surface-feedback-success:#1e4d3a;--content-feedback-error:#f68888;--surface-feedback-error:#4d0000;--content-feedback-warning:#fde57e;--surface-feedback-warning:#78310b;--content-feedback-info:#5aa5eb;--surface-feedback-info:#00182e;--ai-bubble-background:rgba(237,128,239,.2);
+ --content-feedback-success:#b8f1d2;--surface-feedback-success:#1e4d3a;--content-feedback-error:#f68888;--surface-feedback-error:#4d0000;--content-feedback-warning:#fde57e;--surface-feedback-warning:#78310b;--content-feedback-info:#5aa5eb;--surface-feedback-info:#00182e;--surface-ai-bubble:rgba(237,128,239,.2);
 ;--stroke-strong:#cccccc}
 .theme{--brand-primary:#83C6F5;--chart-categorical-1:#83C6F5;--chart-categorical-2:#F3C479;--chart-categorical-3:#F2A1CA;--chart-categorical-4:#C4C36F;--chart-categorical-5:#BAB3FE;--chart-categorical-6:#FBA1A3;--chart-categorical-7:#9BCF8A;--chart-categorical-8:#DBA8EB;--chart-categorical-9:#6BCBF4;--chart-categorical-10:#F7A980;--brand-primary-900:#0464A9;--brand-primary-300:#A8D5F5;--brand-support-50:#E7F2F9;--brand-primary-strong:#0464A9;--brand-support-subtle:#E7F2F9;--background-page-dark:#121A33;--chart-sequential-1:#D9EFFF;--chart-sequential-2:#A8D8FB;--chart-sequential-3:#79C0F1;--chart-sequential-4:#58A7DC;--chart-sequential-5:#3E8EC2;--chart-sequential-6:#2E76A3;--chart-sequential-7:#1D5E85;}
 .theme[data-style][data-mode="dark"]{--brand-primary-strong:#A8D5F5;--brand-support-subtle:#1D2A35}
@@ -4705,8 +4705,8 @@ button.field__container{cursor:pointer}
 .icon-button .icon{width:20px;height:20px}
 .button:active,.button.is-pressed{transform:scale(.97)}
 .button--glass:active,.button--glass.is-pressed{box-shadow:inset 0 0 0 2px #fff,var(--effect-style-shadow)}
-.button:focus-visible,.button.is-focus,.icon-trigger:focus-visible,.icon-trigger.is-focus,.menu-item.is-focus,.group-tabs__tab.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
-.button--primary:focus-visible,.button--primary.is-focus{outline-offset:0;box-shadow:inset 0 0 0 1px var(--focus-gap)}
+.button:focus-visible,.button.is-focus,.icon-trigger:focus-visible,.icon-trigger.is-focus,.menu-item.is-focus,.group-tabs__tab.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
+.button--primary:focus-visible,.button--primary.is-focus{outline-offset:0;box-shadow:inset 0 0 0 1px var(--stroke-focus-gap)}
 .button[disabled],.button.is-disabled,.icon-trigger.is-disabled{opacity:.4;pointer-events:none}
 .icon-trigger{width:44px;height:44px;border-radius:var(--radius-icon-trigger);display:inline-grid;place-items:center;border:0;cursor:pointer;color:var(--content-default);background:var(--surface-container);box-shadow:inset 0 0 0 1px var(--stroke-control),var(--effect-style-shadow);backdrop-filter:var(--effect-glass-blur);transition:background .2s,transform .1s}
 .icon-trigger:hover,.icon-trigger.is-hover{background:var(--surface-container-hover)}
@@ -4733,16 +4733,16 @@ button.field__container{cursor:pointer}
 .ask-field__container{display:flex;align-items:center;gap:var(--space-field-container-ask-gap);padding:var(--space-field-container-ask-padding-y) var(--space-field-container-ask-padding-right) var(--space-field-container-ask-padding-y) var(--space-field-container-ask-padding-left);border-radius:var(--radius-field-container-ask);min-height:56px;width:440px;max-width:100%}
 .ask-field__container input{flex:1;min-width:0;border:0;background:none;font:400 14px "Neue Montreal",sans-serif;color:var(--content-default);outline:none}
 .ask-field__container input::placeholder{color:var(--content-secondary)}
-.ask-field__container.is-focus{box-shadow:inset 0 0 0 2px var(--focus-ring),var(--effect-style-shadow)}
+.ask-field__container.is-focus{box-shadow:inset 0 0 0 2px var(--stroke-focus),var(--effect-style-shadow)}
 .ask-field__container.is-disabled{opacity:.45}
 .ask-field__container .ask-field__secondary-button{width:40px;height:40px;border-radius:var(--radius-ask-field-secondary-button);display:grid;place-items:center;color:var(--content-secondary)}
 .ask-field__container .ask-field__send-button{width:40px;height:40px;border-radius:var(--radius-ask-field-send-button);display:grid;place-items:center;background:var(--surface-inverse);color:var(--content-inverse)}
 .date-chip{height:46px;display:inline-flex;align-items:center;gap:var(--space-date-chip-gap);padding:0 var(--space-date-chip-padding-right) 0 var(--space-date-chip-padding-left);border-radius:var(--radius-date-chip);font:400 14px "Neue Montreal",sans-serif;background:var(--surface-container);box-shadow:inset 0 0 0 1px var(--stroke-control),var(--effect-style-shadow);backdrop-filter:var(--effect-glass-blur)}
 .date-chip .icon{width:18px;height:18px}
-.date-chip.is-hover{background:var(--surface-container-hover)}.date-chip.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}.date-chip.is-disabled{opacity:.45}
+.date-chip.is-hover{background:var(--surface-container-hover)}.date-chip.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}.date-chip.is-disabled{opacity:.45}
 .chat-bubble__bubble{max-width:424px;padding:var(--space-chat-bubble-bubble-padding);border-radius:var(--radius-chat-bubble-bubble);font:400 14px/1.45 "Neue Montreal",sans-serif}
 .chat-bubble__bubble--user{background:var(--surface-base)}
-.chat-bubble__bubble--zalia{background:var(--ai-bubble-background);box-shadow:var(--effect-style-ai),inset 0 0 0 1px var(--ai-bubble-stroke);backdrop-filter:blur(24px)}
+.chat-bubble__bubble--zalia{background:var(--surface-ai-bubble);box-shadow:var(--effect-style-ai),inset 0 0 0 1px var(--stroke-ai-bubble);backdrop-filter:blur(24px)}
 .summary-table{padding:var(--space-summary-table-padding) var(--space-summary-table-padding);border-radius:var(--radius-summary-table);width:440px;max-width:100%;font:400 14px "Neue Montreal",sans-serif}
 .summary-table .summary-table__header{display:flex;justify-content:space-between;padding-bottom:var(--space-summary-table-header-padding-bottom)}.summary-table .summary-table__header b{font-weight:700}
 .summary-table .summary-table__row{display:flex;align-items:center;gap:var(--space-summary-table-row-gap);padding:var(--space-summary-table-row-padding-y) 0;border-top:1px solid var(--stroke-divider)}.summary-table .summary-table__row>:first-child{flex:1;font-weight:500}
@@ -4802,13 +4802,13 @@ button.field__container{cursor:pointer}
 .tab{position:relative;height:44px;box-sizing:border-box;padding:0 var(--space-tab-padding-x);border:0;background:none;display:inline-flex;align-items:center;gap:var(--space-tab-gap);font:500 14px/17px "Neue Montreal",sans-serif;color:var(--content-secondary);cursor:pointer;white-space:nowrap}
 .tab:hover,.tab.is-hover,.tab.is-active{color:var(--content-default)}
 .tab.is-active{box-shadow:inset 0 -2px 0 var(--surface-inverse)}
-.tab.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px;border-radius:var(--radius-tab)}
+.tab.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px;border-radius:var(--radius-tab)}
 .tab.is-disabled{opacity:.4;cursor:default}
 .accordion{display:flex;flex-direction:column;width:320px;font-family:"Neue Montreal",sans-serif}
 .accordion+.accordion{box-shadow:inset 0 1px 0 var(--stroke-divider)}
 .accordion .accordion__header{width:100%;display:flex;align-items:center;gap:var(--space-accordion-header-gap);height:48px;padding:0 var(--space-accordion-header-padding-x);border:0;border-radius:var(--radius-accordion-header);background:none;cursor:pointer;color:var(--content-default);font:500 14px/17px "Neue Montreal",sans-serif;text-align:left}
 .accordion .accordion__header.is-hover,.accordion .accordion__header:hover{background:var(--surface-container-hover)}
-.accordion .accordion__header.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.accordion .accordion__header.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .accordion .accordion__title{flex:1;min-width:0}
 .accordion .accordion__summary{font:400 12px/14px "Neue Montreal",sans-serif;color:var(--content-secondary)}
 .accordion .accordion__chevron{width:20px;height:20px;color:var(--content-secondary)}
@@ -4855,14 +4855,14 @@ button.field__container{cursor:pointer}
 .chart-tooltip .status-tag{align-self:flex-start}
 .prompt-suggestion{display:inline-flex;align-items:center;gap:var(--space-prompt-suggestion-gap);height:36px;padding:0 var(--space-prompt-suggestion-padding-x);border:0;border-radius:var(--radius-prompt-suggestion);background:var(--surface-container);box-shadow:inset 0 0 0 1px var(--stroke-control);font:400 14px/17px "Neue Montreal",sans-serif;color:var(--content-default);cursor:pointer;text-align:left;white-space:nowrap}
 .prompt-suggestion:hover,.prompt-suggestion.is-hover{background:var(--surface-container-hover)}
-.prompt-suggestion.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.prompt-suggestion.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .prompt-suggestion .icon{width:20px;height:20px;color:var(--content-secondary);flex:none}
 .theme[data-style="futuristic"][data-mode] .prompt-suggestion{background-image:var(--effect-glass-sheen);box-shadow:var(--effect-glass-highlight),var(--effect-style-shadow);backdrop-filter:var(--effect-glass-blur)}
 .prompt-suggestion--card{width:216px;height:auto;min-height:56px;padding:var(--space-prompt-suggestion-card-padding-y) var(--space-prompt-suggestion-card-padding-x);border-radius:var(--radius-prompt-suggestion-card);gap:var(--space-prompt-suggestion-card-gap);white-space:normal}
 .source-chip{display:inline-flex;align-items:center;gap:var(--space-source-chip-gap);height:28px;padding:0 var(--space-source-chip-padding-right) 0 var(--space-source-chip-padding-left);border:0;border-radius:var(--radius-source-chip);background:var(--surface-base);box-shadow:inset 0 0 0 1px var(--stroke-neutral);font:500 12px/14px "Neue Montreal",sans-serif;color:var(--content-default);cursor:pointer}
 .source-chip .icon{width:16px;height:16px;color:var(--content-secondary)}
 .source-chip:hover,.source-chip.is-hover{background:var(--surface-container-hover)}
-.source-chip.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.source-chip.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .source-chip.is-active{background:var(--surface-inverse);color:var(--content-inverse);box-shadow:none}
 .source-chip.is-active .icon{color:var(--content-inverse)}
 .theme[data-style="futuristic"][data-mode] .source-chip:not(.is-active){background:var(--surface-container);box-shadow:var(--effect-glass-highlight);backdrop-filter:var(--effect-glass-blur)}
@@ -4913,8 +4913,8 @@ button.field__container{cursor:pointer}
 @media (prefers-reduced-motion:reduce){.theme *{animation:none!important;transition:none!important}}
 
 /* ===== Componentes AI Suite (v2) ===== */
-.theme{--focus-ring:#111111;--focus-gap:#ffffff}
-.theme[data-style][data-mode="dark"]{--focus-ring:#ffffff;--focus-gap:#2b2b2b}
+.theme{--stroke-focus:#111111;--stroke-focus-gap:#ffffff}
+.theme[data-style][data-mode="dark"]{--stroke-focus:#ffffff;--stroke-focus-gap:#2b2b2b}
 .theme .field__label{display:block;font:500 12px/14px "Neue Montreal",sans-serif;color:var(--content-default);margin-bottom:var(--space-field-gap);padding-left:var(--space-field-label-padding-left)}
 .theme .field__helper-text{display:block;font:400 12px/14px "Neue Montreal",sans-serif;color:var(--content-secondary);margin-top:var(--space-field-gap);padding-left:var(--space-field-helper-text-padding-left)}
 .theme .field__helper-text.field__helper-text--error{color:var(--content-feedback-error)}
@@ -4981,7 +4981,7 @@ button.field__container{cursor:pointer}
 .field__container .icon{width:20px;height:20px;color:var(--content-secondary)}
 .field__container .field__value{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .field__container:hover,.field__container.is-hover{background:var(--surface-container-hover)}
-.field__container:focus-within,.field__container.is-focus,.field.is-open .field__container{box-shadow:inset 0 0 0 2px var(--focus-ring),var(--effect-style-shadow)}
+.field__container:focus-within,.field__container.is-focus,.field.is-open .field__container{box-shadow:inset 0 0 0 2px var(--stroke-focus),var(--effect-style-shadow)}
 .field__container.is-error{box-shadow:inset 0 0 0 2px var(--content-feedback-error),var(--effect-style-shadow)}
 .field.is-disabled{opacity:.45;pointer-events:none}
 button.field__container{cursor:pointer}
@@ -5024,7 +5024,7 @@ button.field__container{cursor:pointer}
 .checkbox input:checked+.checkbox__box .icon,.checkbox.is-checked .checkbox__box .icon{opacity:1}
 .checkbox.is-mixed .checkbox__box::after{content:"";width:10px;height:2px;background:var(--content-inverse);border-radius:var(--radius-checkbox-box-after)}
 .checkbox:hover .checkbox__box,.checkbox.is-hover .checkbox__box{box-shadow:inset 0 0 0 1.5px var(--content-default)}
-.checkbox input:focus-visible+.checkbox__box,.checkbox.is-focus .checkbox__box,.radio input:focus-visible+.radio__circle,.radio.is-focus .radio__circle,.toggle input:focus-visible+.toggle__track,.toggle.is-focus .toggle__track{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.checkbox input:focus-visible+.checkbox__box,.checkbox.is-focus .checkbox__box,.radio input:focus-visible+.radio__circle,.radio.is-focus .radio__circle,.toggle input:focus-visible+.toggle__track,.toggle.is-focus .toggle__track{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .checkbox.is-disabled,.radio.is-disabled,.toggle.is-disabled{opacity:.4;pointer-events:none}
 .radio .radio__circle{width:20px;height:20px;border-radius:var(--radius-radio-circle);box-sizing:border-box;box-shadow:inset 0 0 0 1.5px var(--stroke-strong);background:var(--surface-base);display:grid;place-items:center;transition:box-shadow .15s}
 .radio .radio__circle::after{content:"";width:10px;height:10px;border-radius:var(--radius-radio-circle-after);background:var(--surface-inverse);transform:scale(0);transition:transform .15s}
@@ -5042,14 +5042,14 @@ button.field__container{cursor:pointer}
 .segmented-control button{height:36px;padding:0 var(--space-segmented-control-segment-padding-x);border:0;border-radius:var(--radius-segmented-control-segment);background:none;font:500 14px "Neue Montreal",sans-serif;color:var(--content-secondary);cursor:pointer;display:inline-flex;align-items:center;gap:var(--space-segmented-control-segment-gap);white-space:nowrap;transition:background .2s,color .2s}
 .segmented-control button:hover,.segmented-control button.is-hover{color:var(--content-default);background:var(--surface-container-hover)}
 .segmented-control button[aria-checked="true"]{background:var(--surface-inverse);color:var(--content-inverse)}
-.segmented-control button:focus-visible{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.segmented-control button:focus-visible{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 .segmented-control.is-disabled{opacity:.45;pointer-events:none}
 .segmented-control--small button{height:30px;padding:0 var(--space-segmented-control-segment-small-padding-x);font-size:12px;line-height:14px}
 .quantity-stepper{display:inline-flex;align-items:center;gap:var(--space-quantity-stepper-gap);padding:var(--space-quantity-stepper-padding);border-radius:var(--radius-quantity-stepper);background:var(--surface-container);box-shadow:inset 0 0 0 1px var(--stroke-control),var(--effect-style-shadow);backdrop-filter:var(--effect-glass-blur)}
 .quantity-stepper button{width:36px;height:36px;border:0;border-radius:var(--radius-quantity-stepper-button);background:none;display:grid;place-items:center;color:var(--content-default);cursor:pointer}
 .quantity-stepper button:hover{background:var(--surface-container-hover)}.quantity-stepper button:disabled{opacity:.35;cursor:default}
 .quantity-stepper input{width:48px;border:0;background:none;text-align:center;font:500 16px "Neue Montreal",sans-serif;color:var(--content-default);outline:none}
-.quantity-stepper.is-focus{box-shadow:inset 0 0 0 2px var(--focus-ring),var(--effect-style-shadow)}.quantity-stepper.is-disabled{opacity:.45;pointer-events:none}
+.quantity-stepper.is-focus{box-shadow:inset 0 0 0 2px var(--stroke-focus),var(--effect-style-shadow)}.quantity-stepper.is-disabled{opacity:.45;pointer-events:none}
 /* navegação */
 .breadcrumbs{display:flex;align-items:center;gap:var(--space-breadcrumbs-gap);font:400 14px "Neue Montreal",sans-serif;flex-wrap:wrap}
 .breadcrumbs a{color:var(--content-secondary);text-decoration:none;padding:var(--space-breadcrumbs-link-padding-y) var(--space-breadcrumbs-link-padding-x);border-radius:var(--radius-breadcrumbs-link)}
@@ -5230,12 +5230,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .m-hero .stage{overflow:visible!important;z-index:61}
 /* foco visível também nos componentes de vidro (borda de 2 px) */
 .theme[data-style="futuristic"][data-mode] .field__container:focus-within,.theme[data-style="futuristic"][data-mode] .field__container.is-focus,.theme[data-style="futuristic"][data-mode] .field.is-open .field__container,
-.theme[data-style="futuristic"][data-mode] .quantity-stepper.is-focus,.theme[data-style="futuristic"][data-mode] .quantity-stepper:focus-within{box-shadow:inset 0 0 0 2px var(--focus-ring),var(--effect-style-shadow)!important}
+.theme[data-style="futuristic"][data-mode] .quantity-stepper.is-focus,.theme[data-style="futuristic"][data-mode] .quantity-stepper:focus-within{box-shadow:inset 0 0 0 2px var(--stroke-focus),var(--effect-style-shadow)!important}
 .theme[data-style="futuristic"][data-mode] .field__container.is-error{box-shadow:inset 0 0 0 2px var(--content-feedback-error),var(--effect-style-shadow)!important}
 .theme[data-style="futuristic"][data-mode] .button--glass:focus-visible,.theme[data-style="futuristic"][data-mode] .button--glass.is-focus,.theme[data-style="futuristic"][data-mode] .icon-trigger:focus-visible,.theme[data-style="futuristic"][data-mode] .icon-trigger.is-focus,
-.theme[data-style="futuristic"][data-mode] .filter-chips:focus-visible,.theme[data-style="futuristic"][data-mode] .filter-chips.is-focus,.theme[data-style="futuristic"][data-mode] .date-chip.is-focus,.theme[data-style="futuristic"][data-mode] .date-chip:focus-visible,.theme[data-style="futuristic"][data-mode] .segmented-control.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
-.filter-chips.is-focus,.filter-chips:focus-visible,.segmented-control.is-focus,.group-tabs__tab.is-focus,.top-navigation button.is-focus{outline:2px solid var(--focus-ring);outline-offset:-2px}
-.icon-dropdown.is-focus .icon-trigger{outline:2px solid var(--focus-ring);outline-offset:-2px}
+.theme[data-style="futuristic"][data-mode] .filter-chips:focus-visible,.theme[data-style="futuristic"][data-mode] .filter-chips.is-focus,.theme[data-style="futuristic"][data-mode] .date-chip.is-focus,.theme[data-style="futuristic"][data-mode] .date-chip:focus-visible,.theme[data-style="futuristic"][data-mode] .segmented-control.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
+.filter-chips.is-focus,.filter-chips:focus-visible,.segmented-control.is-focus,.group-tabs__tab.is-focus,.top-navigation button.is-focus{outline:2px solid var(--stroke-focus);outline-offset:-2px}
+.icon-dropdown.is-focus .icon-trigger{outline:2px solid var(--stroke-focus);outline-offset:-2px}
 /* opção escolhida com o mesmo comportamento do item ativo do menu */
 .option-list__option[aria-selected="true"]{background:var(--surface-selected);color:var(--content-default);font-weight:500}
 .option-list__option .option-list__check{display:none}
@@ -5819,7 +5819,7 @@ const C={
   specs:[["Altura","56"],["Largura","520"],["Raio","Total (pílula)"],["Padding","6 6 6 20 · gap 4"],["Texto","Body 14 Regular"],["Falar (opcional)","Botão de ícone Terciário · 32 · desligado por padrão · pressionado enquanto grava"],["Gravando","Onda 4 barras · ai/accent · texto Ouvindo…"],["Enviar","Botão de ícone Principal · 44"]],tokens:["surface/container","stroke/control","surface/container-hover","Effect/Glass","content/secondary","radius/ask-field/secondary-button","radius/ask-field/send-button","radius/ask-field/voice-wave-i","radius/button","radius/field/container","radius/field/container/ask","radius/icon-button","space/ask-field/recording-text/margin-left","space/ask-field/voice-wave/gap","space/button/gap","space/button/padding-x","space/button/padding-y","space/field/container/ask/gap","space/field/container/ask/padding-left","space/field/container/ask/padding-right","space/field/container/ask/padding-y","space/field/container/gap","space/field/container/multiline/padding-x","space/field/container/multiline/padding-y","space/field/container/padding-left","space/field/container/padding-right","space/field/container/padding-y","space/field/counter/padding-right","space/field/footer/gap","space/field/gap","space/field/helper-text/padding-left","space/field/label/padding-left","space/icon-button/padding","space/icon-button/tertiary/padding"],
   rules:[["Sem rótulo","O campo fica sem rótulo porque é o único da área de conversa. O nome para leitores de tela fica no código (aria-label)."],["Botões","Falar usa o Botão de ícone Terciário e é opcional (desligado por padrão). Enviar usa o Botão de ícone Principal."],["Gravando","Ao tocar no microfone, o campo mostra a onda e o texto Ouvindo…, e o microfone fica pressionado. Tocar de novo para de ouvir."],["Só para a Zal.ia","Em formulários, use o Input, que tem rótulo e raio 12."]]},
  bubble:{g:"Zal.ia",label:"Chat Bubble",vl:"Author",variants:[["user","User"],["ai","Zal.ia"],["thinking","Zal.ia thinking"]],
-  html:(v)=>v==="thinking"?`<div class="chat-bubble"><span class="chat-bubble__author">Zal.ia</span><div class="chat-bubble__bubble chat-bubble__bubble--zalia"><span class="chat-bubble__thinking"><span class="chat-bubble__dots" aria-hidden="true"><i class="chat-bubble__dot"></i><i class="chat-bubble__dot"></i><i class="chat-bubble__dot"></i></span><span class="chat-bubble__thinking-text" role="status">Analisando os dados de vendas…</span></span></div></div>`:v==="ai"?`<div class="chat-bubble"><span class="chat-bubble__author">Zal.ia</span><div class="chat-bubble__bubble chat-bubble__bubble--zalia">Duas lojas ficaram abaixo da meta em outubro. A Loja Lago Azul teve o maior desvio, puxado pela falta de estoque em 12 itens de alto giro desde o dia 23.</div><div class="chat-bubble__response-actions"><button type="button" class="chat-bubble__action" aria-label="Copiar">${I("content_copy")}</button><button type="button" class="chat-bubble__action" aria-label="Gostei">${I("thumb_up")}</button><button type="button" class="chat-bubble__action" aria-label="Não gostei">${I("thumb_down")}</button><button type="button" class="chat-bubble__action" aria-label="Mais opções">${I("more_horiz")}</button></div></div>`:`<div class="chat-bubble__bubble chat-bubble__bubble--user">Quais lojas ficaram abaixo da meta em outubro?</div>`,specs:[["Padding","16"],["Raio","24"],["Largura máx.","424"],["Texto","Body 14 Regular"],["Autor","Body 12 · content/secondary · gap 8"],["Ações do chat","22 · ícone 14 · gap 4"],["Borda (Zal.ia)","1 · #ED80EF 50%"],["Brilho (Zal.ia)","Sombra 8 · #FD79F5 30%"],["Glass (Zal.ia)","Vidro universal: efeito Glass (luz a -45°, refração, frost 4) · sombra effect/glass-shadow"]],tokens:["surface/base","surface/glass","ai/bubble/stroke","ai/glow","radius/chat-bubble/action","radius/chat-bubble/bubble","radius/chat-bubble/dot","space/chat-bubble/action/padding","space/chat-bubble/bubble/padding","space/chat-bubble/dots/gap","space/chat-bubble/gap","space/chat-bubble/response-actions/gap","space/chat-bubble/thinking/gap"],rules:[["Default e vidro","Sobre fundo neutro, use o Default (branco). Sobre o plano de fundo do Futuristic, use o Glass."],["O balão da Zal.ia tem vidro próprio","Rosa a 2%, borda rosa a 50% e brilho rosa, como no Figma. O do usuário usa o vidro comum."]]},
+  html:(v)=>v==="thinking"?`<div class="chat-bubble"><span class="chat-bubble__author">Zal.ia</span><div class="chat-bubble__bubble chat-bubble__bubble--zalia"><span class="chat-bubble__thinking"><span class="chat-bubble__dots" aria-hidden="true"><i class="chat-bubble__dot"></i><i class="chat-bubble__dot"></i><i class="chat-bubble__dot"></i></span><span class="chat-bubble__thinking-text" role="status">Analisando os dados de vendas…</span></span></div></div>`:v==="ai"?`<div class="chat-bubble"><span class="chat-bubble__author">Zal.ia</span><div class="chat-bubble__bubble chat-bubble__bubble--zalia">Duas lojas ficaram abaixo da meta em outubro. A Loja Lago Azul teve o maior desvio, puxado pela falta de estoque em 12 itens de alto giro desde o dia 23.</div><div class="chat-bubble__response-actions"><button type="button" class="chat-bubble__action" aria-label="Copiar">${I("content_copy")}</button><button type="button" class="chat-bubble__action" aria-label="Gostei">${I("thumb_up")}</button><button type="button" class="chat-bubble__action" aria-label="Não gostei">${I("thumb_down")}</button><button type="button" class="chat-bubble__action" aria-label="Mais opções">${I("more_horiz")}</button></div></div>`:`<div class="chat-bubble__bubble chat-bubble__bubble--user">Quais lojas ficaram abaixo da meta em outubro?</div>`,specs:[["Padding","16"],["Raio","24"],["Largura máx.","424"],["Texto","Body 14 Regular"],["Autor","Body 12 · content/secondary · gap 8"],["Ações do chat","22 · ícone 14 · gap 4"],["Borda (Zal.ia)","1 · #ED80EF 50%"],["Brilho (Zal.ia)","Sombra 8 · #FD79F5 30%"],["Glass (Zal.ia)","Vidro universal: efeito Glass (luz a -45°, refração, frost 4) · sombra effect/glass-shadow"]],tokens:["surface/base","surface/glass","stroke/ai-bubble","ai/glow","radius/chat-bubble/action","radius/chat-bubble/bubble","radius/chat-bubble/dot","space/chat-bubble/action/padding","space/chat-bubble/bubble/padding","space/chat-bubble/dots/gap","space/chat-bubble/gap","space/chat-bubble/response-actions/gap","space/chat-bubble/thinking/gap"],rules:[["Default e vidro","Sobre fundo neutro, use o Default (branco). Sobre o plano de fundo do Futuristic, use o Glass."],["O balão da Zal.ia tem vidro próprio","Rosa a 2%, borda rosa a 50% e brilho rosa, como no Figma. O do usuário usa o vidro comum."]]},
  mini:{g:"Zal.ia",label:"Summary Table",variants:[["full","Tela cheia"]],
   html:()=>`<div class="summary-table surface"><div class="summary-table__header"><b class="summary-table__title">Lojas abaixo da meta · outubro</b><span class="summary-table__subtitle" style="color:var(--content-secondary);font-size:12px">2 de 12 lojas</span></div><div class="summary-table__row"><span class="summary-table__label">Loja Lago Azul</span><span class="summary-table__label">R$ 263.500</span><span class="summary-table__label" style="color:var(--content-feedback-error)">−R$ 16.500</span><span class="status-tag status-tag--error">94%</span></div><div class="summary-table__row"><span class="summary-table__label">Loja Vila Nova</span><span class="summary-table__label">R$ 298.140</span><span class="summary-table__label" style="color:var(--content-feedback-error)">−R$ 1.860</span><span class="status-tag status-tag--error">99%</span></div></div>`,specs:[["Padding","24"],["Largura","512"],["Título","Heading 16 Medium"],["Contagem","Body 12 Regular"],["Linha","padding 12 0 · gap 16 · divisória 1"],["Texto da linha","Body 14 · nome em Medium"]],tokens:["surface/container","stroke/container","stroke/divider","radius/status-tag","radius/summary-table","space/status-tag/gap","space/status-tag/padding-x","space/status-tag/padding-y","space/summary-table/header/padding-bottom","space/summary-table/padding","space/summary-table/row/gap","space/summary-table/row/padding-y"],rules:[["Título","Heading 14 Bold, com a contagem à direita."]]},
  kpi:{g:"Dados",label:"KPI Card",desc:"Cartão de indicador, como no Figma (KPI Card): rótulo e ações do módulo no topo, valor e a variação com a comparação.",vl:"Trend",variants:[["pos","Positive"],["neg","Negative"]],states:[["default","Default"],["hover","Hover"]],
@@ -5948,12 +5948,12 @@ function TOKREF(n){ const g=typeof isGlass==="function"&&isGlass(); const d=S.mo
  "surface/floating":d?"Base/Neutral/1000":"Base/Neutral/50","surface/overlay":"Base/Alpha/Black-30",
  "stroke/container":g?(d?"Base/Alpha/White-16":"Base/Alpha/White-40"):"Stroke/Base/Light","stroke/control":g?(d?"Base/Alpha/White-16":"Base/Neutral/50"):"Stroke/Base/Light","stroke/divider":g?(d?"Base/Alpha/White-16":"Base/Alpha/White-40"):"Stroke/Base/Light",
  "surface/inverse":d?"Base/Primary/White":"Base/Primary/Black","stroke/strong":d?"Base/Neutral/200":"Base/Neutral/700","content/inverse":"Text/Base/Inverse","content/default":"Text/Base/Default","content/secondary":"Text/Base/Secondary","surface/base":"Surface/Base/Default","Stroke/Base/Light":"Stroke/Base/Light",
- "ai/accent":"Brand/Zalia/Primary base/500","ai/bubble/background":"Brand/Zalia/Alpha/Primary-30","ai/bubble/stroke":"Brand/Zalia/Alpha/Primary-50","ai/glow":"Brand/Zalia/Alpha/Primary-30",
+ "ai/accent":"Brand/Zalia/Primary base/500","surface/ai-bubble":"Brand/Zalia/Alpha/Primary-30","stroke/ai-bubble":"Brand/Zalia/Alpha/Primary-50","ai/glow":"Brand/Zalia/Alpha/Primary-30",
  "brand/support-subtle":P==="Zetti"?(d?"Base/Neutral/1000":"Base/Neutral/50"):`Brand/${P}/Support base/50`,"brand/primary-strong":P==="Zetti"?(d?"Base/Primary/White":"Base/Neutral/1000"):`Brand/${P}/Primary base/${d?300:900}`,"brand/primary":P==="Zetti"?"Base/Neutral/900":`Brand/${P}/Primary base/500`,
  "surface/table-header":g?(d?"Base/Alpha/White-16":"Base/Primary/White"):(d?"Base/Neutral/800":"Base/Neutral/50"),"surface/brand-subtle":P==="Zetti"?(d?"Base/Neutral/1000":"Base/Neutral/50"):(d?`Brand/${P}/Support base/Dark`:P==="Taxz"?"Brand/Taxz/Primary base/100":`Brand/${P}/Support base/50`),"content/brand":P==="Zetti"?(d?"Base/Primary/White":"Base/Neutral/1000"):`Brand/${P}/Primary base/${d?300:900}`,"content/link":P==="Zetti"?(d?"Base/Primary/White":"Base/Neutral/1000"):`Brand/${P}/Primary base/${d?300:900}`,"stroke/cell-selected":P==="Zetti"?(d?"Base/Primary/White":"Base/Neutral/1000"):`Brand/${P}/Primary base/${d?300:900}`,"surface/cell-selected":g&&d?"Base/Alpha/White-10":(d?"Base/Alpha/White-10":"brand/selection"),"surface/toggle-knob":"Base/Primary/White",
  "Effect/Glass":"Estilo de efeito Effect/Glass"};
  return M[n]||(n.includes("*")||n.includes("–")?"Conjunto · ver Estilos":n); }
-const VARS={"surface/container":"--surface-container","surface/container-hover":"--surface-container-hover","surface/card-hover":"--surface-card-hover","surface/container-subtle":"--surface-container-subtle","surface/selected":"--surface-selected","surface/floating":"--surface-floating","surface/glass-floating":"--surface-glass-floating","surface/overlay":"--surface-overlay","stroke/container":"--stroke-container","stroke/control":"--stroke-control","surface/inverse":"--surface-inverse","content/inverse":"--content-inverse","content/default":"--content-default","content/secondary":"--content-secondary","surface/base":"--surface-base","ai/accent":"--ai-accent","ai/bubble/background":"--ai-bubble-background","ai/bubble/stroke":"--ai-bubble-stroke","brand/support-subtle":"--brand-support-subtle","brand/primary-strong":"--brand-primary-strong","brand/primary":"--brand-primary","surface/table-header":"--surface-table-header","surface/brand-subtle":"--surface-brand-subtle","content/brand":"--content-brand","content/link":"--content-link","stroke/cell-selected":"--stroke-cell-selected","surface/cell-selected":"--surface-cell-selected","chart/highlight":"--chart-highlight","chart/support":"--chart-support","surface/toggle-knob":"--surface-toggle-knob","stroke/divider":"--stroke-divider","stroke/strong":"--stroke-strong"};
+const VARS={"surface/container":"--surface-container","surface/container-hover":"--surface-container-hover","surface/card-hover":"--surface-card-hover","surface/container-subtle":"--surface-container-subtle","surface/selected":"--surface-selected","surface/floating":"--surface-floating","surface/glass-floating":"--surface-glass-floating","surface/overlay":"--surface-overlay","stroke/container":"--stroke-container","stroke/control":"--stroke-control","surface/inverse":"--surface-inverse","content/inverse":"--content-inverse","content/default":"--content-default","content/secondary":"--content-secondary","surface/base":"--surface-base","ai/accent":"--ai-accent","surface/ai-bubble":"--surface-ai-bubble","stroke/ai-bubble":"--stroke-ai-bubble","brand/support-subtle":"--brand-support-subtle","brand/primary-strong":"--brand-primary-strong","brand/primary":"--brand-primary","surface/table-header":"--surface-table-header","surface/brand-subtle":"--surface-brand-subtle","content/brand":"--content-brand","content/link":"--content-link","stroke/cell-selected":"--stroke-cell-selected","surface/cell-selected":"--surface-cell-selected","chart/highlight":"--chart-highlight","chart/support":"--chart-support","surface/toggle-knob":"--surface-toggle-knob","stroke/divider":"--stroke-divider","stroke/strong":"--stroke-strong"};
 
 /* ---------- estado ---------- */
 const NOSURF=["badge","avatar","tab","accordion","empty","estilos","metric","status","sum","button","iconbutton","checkbox","radio","toggle","menuitem","breadcrumbs","stepper","pagination","tag","tooltip"];
@@ -5986,7 +5986,7 @@ function overview(c){ const vs=c.variants||[["x","Default"]];
  return sec("variantes",vs.length>1?"Variantes":"Estados",vs.length>1?"Escolha a variante pelo peso da ação ou pelo contexto.":"O componente em cada estado.",`<div class="m-grid">${cards.map(([l,h,k])=>`<div class="m-card m-plain${c.wide?" m-card--wide":""}"><div class="pv ${TH(k)}" ${vs.length>1?"":'style="pointer-events:none"'}>${h}</div><div class="cap"><b>${l}</b><span>${c.label}</span></div></div>`).join("")}</div>`)
   +sec("quando-usar","Quando usar",c.desc||"",`<div class="m-rules">${(c.rules||[]).slice(0,2).map(RULE).join("")}</div>`); }
 function STROKE(c,tk){ const r=[]; if(tk.includes("stroke/control")) r.push(["Borda","1 px · stroke/control (vidro: borda de luz)"]); if(tk.includes("stroke/container")) r.push(["Borda do contêiner","1 px · stroke/container"]); if(tk.includes("stroke/divider")) r.push(["Divisória","1 px · stroke/divider"]); if(tk.includes("stroke/strong")) r.push(["Contorno","1,5 px · stroke/strong"]);
- if(c.states&&c.states.some(s=>s[0]==="focus")) r.push(["Foco","Primary: respiro de 1 px por dentro (focus/gap) e anel de 2 px por fora (focus/ring). Secondary, Glass e Tertiary: traço de 2 px por dentro (focus/ring), como nos campos"]); if(c.states&&c.states.some(s=>s[0]==="error")) r.push(["Erro","Contorno de 2 px · content/feedback/error"]); return r; }
+ if(c.states&&c.states.some(s=>s[0]==="focus")) r.push(["Foco","Primary: respiro de 1 px por dentro (stroke/focus-gap) e anel de 2 px por fora (stroke/focus). Secondary, Glass e Tertiary: traço de 2 px por dentro (stroke/focus), como nos campos"]); if(c.states&&c.states.some(s=>s[0]==="error")) r.push(["Erro","Contorno de 2 px · content/feedback/error"]); return r; }
 function bgs(){ const ST=[["futuristic","Futuristic","Imagem de nuvens do produto, com as variantes de vidro por cima."],["modern","Modern","Degradê suave do tom do produto para o branco, com as variantes padrão."],["clean","Clean","Fundo neutro, com as variantes padrão (brancas)."]];
  return sec("fundos","Planos de fundo","Os fundos de cada estilo, no claro e no escuro, para o produto escolhido nos controles. Cada exemplo mostra um cartão e um chip aplicados sobre o fundo.",`<div class="m-bgs">${ST.map(([k,l,d])=>["light","dark"].map(m=>`<figure class="m-bg m-plain"><div class="theme background pvb" data-style="${k}" data-mode="${m}" data-product="${S.product}"><div class="kpi-card surface"><span style="color:var(--content-secondary);font-size:13px">Faturamento</span><span class="kpi-card__value" style="font-size:24px">R$ 2,48 mi</span><span><span class="status-tag status-tag--success">${I("trending_up")}+8,2%</span></span></div><button type="button" class="filter-chips">${I("warehouse")}Estoque <i class="filter-chips__counter">9</i></button></div><figcaption><b>${l} · ${m==="light"?"claro":"escuro"}</b><span>${d}</span></figcaption></figure>`).join("")).join("")}</div>`); }
 function specs(c){ if(S.comp==="estilos") return bgs(); const tk=Array.isArray(c.tokens)?c.tokens:((c.tokens||{})[S.variant]||[]); const cs=vals();

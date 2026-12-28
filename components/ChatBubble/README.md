@@ -23,7 +23,7 @@ Chat Bubble da AI Suite.
 
 - `surface-base`
 - `surface-glass`
-- `ai-bubble-stroke`
+- `stroke-ai-bubble`
 - `ai-glow`
 
 ## Tokens de espaço e raio

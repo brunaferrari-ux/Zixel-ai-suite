@@ -23,6 +23,10 @@ RULES = [
      "tamanho de texto em px: prefira os estilos de texto do DS (display-26-medium, body-14-regular…)"),
     ("AVISO", re.compile(r'(?<![\w-])(height|min-height)\s*:\s*((?:\d*[13579]|\d*[02468][26])px)\b'),
      "altura fora do grid de 4"),
+    ("AVISO", re.compile(r'(?<![\w-])(box-shadow|outline(?:-color)?|border(?:-[a-z]+)?(?:-color)?)\s*:\s*([^;}"]*var\(--(?:content|surface)-[^;}"]*)'),
+     "traço com token de texto ou de fundo: traço e borda usam --stroke-*; foco e seleção usam --stroke-focus"),
+    ("AVISO", re.compile(r'(?<![\w-])([a-z-]+)\s*:\s*([^;}"]*var\(--(?:focus-ring|focus-gap|ai-bubble-stroke|ai-bubble-background)\)[^;}"]*)'),
+     "nome antigo de token: use --stroke-focus, --stroke-focus-gap, --stroke-ai-bubble ou --surface-ai-bubble"),
 ]
 VAR_DEF = re.compile(r'--[\w-]+\s*:[^;}]*')
 

@@ -30,7 +30,7 @@ A base é neutra e é da Zetti: preto, branco e cinzas, os mesmos componentes e 
 - Seleção de item (menu, opção de lista): `surface-selected`, neutro em todos os produtos.
 - Listas flutuantes e calendário: `surface-floating` (Default) ou o mesmo vidro de tudo no Glass (`surface-glass-floating` tem o valor de `surface-glass`). Véu de modal: `surface-overlay`.
 - Feedback: `content-feedback-*` sobre `surface-feedback-*` (success, error, info, warning). Vermelho só para erro real. No claro, success, error e warning ficam abaixo de 4,5:1 sobre o próprio fundo: use-os em texto de 14 px Medium ou maior e sempre com ícone.
-- Zal.ia: `ai-accent`, igual em todos os produtos; o balão usa `ai-bubble-background`, `ai-bubble-stroke` e `effect-style-ai`.
+- Zal.ia: `ai-accent`, igual em todos os produtos; o balão usa `surface-ai-bubble`, `stroke-ai-bubble` e `effect-style-ai`.
 - Traçados: `stroke-divider` entre itens; `stroke-control` e `stroke-container` na variante Default (o mesmo cinza no Modern e no Clean); `stroke-strong` em checkbox e radio; `stroke-glass*` no vidro.
 
 ### Tipografia
@@ -70,7 +70,7 @@ No Figma, use os componentes Futuristic Background e Modern Background (Product 
 Sem comparação (faturamento por dia, ranking, linha, área): `chart-categorical-1` nas barras, `chart-highlight` no destaque e na tendência, `chart-support` em trilhos e preenchimentos. Comparativos (rosca, barras agrupadas e empilhadas, linhas múltiplas): `chart-categorical-1` a `-10`, na ordem; a 1 é a do produto. Mapa de calor: paleta sequencial do produto. Fora dos gráficos, essas paletas não são usadas.
 
 ### Estados e foco
-Estados sempre com os mesmos nomes do Figma: Default, Hover, Focus, Disabled, Active (no código: `is-hover`, `is-focus`, `is-disabled`, `is-active`). Foco: traço de 2 px por dentro em `focus-ring` (como nos campos), em todos os componentes, inclusive nos de vidro. Só nos botões Primary (fundo preto): respiro de 1 px por dentro em `focus-gap` e anel de 2 px por fora em `focus-ring`. O foco não muda o tamanho do componente e não usa camadas extras no Figma. O toque encolhe o botão para 97% (só no código; o Figma não tem variante de pressionado).
+Estados sempre com os mesmos nomes do Figma: Default, Hover, Focus, Disabled, Active (no código: `is-hover`, `is-focus`, `is-disabled`, `is-active`). Foco: traço de 2 px por dentro em `stroke-focus` (como nos campos), em todos os componentes, inclusive nos de vidro. Só nos botões Primary (fundo preto): respiro de 1 px por dentro em `stroke-focus-gap` e anel de 2 px por fora em `stroke-focus`. O foco não muda o tamanho do componente e não usa camadas extras no Figma. O toque encolhe o botão para 97% (só no código; o Figma não tem variante de pressionado).
 
 **Campo desativado** (Input, Dropdown, Date Picker, Ask Field, File Upload): o campo continua inteiro e legível, sem transparência. Fundo `surface-disabled`, traço de 1 px por dentro em `stroke-disabled`, sem sombra e sem vidro; valor e ícones em `content-secondary`; rótulo e ajuda normais. É igual nos três estilos. Use também para um dado já salvo ou preenchido automaticamente que não pode ser editado.
 
